@@ -1,0 +1,1334 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+<External>null</External>
+<External>nil</External>
+<Item class="Workspace" referent="RBX000083"><Properties><string name="Name">Workspace</string><float name="Gravity">196.2</float></Properties><Item class="Part" referent="RBX00007F"><Properties><string name="Name">Baseplate</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>0</X><Y>-10</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4280690740</Color3uint8><token name="Material">816</token><Vector3 name="size"><X>1024</X><Y>20</Y><Z>1024</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="SpawnLocation" referent="RBX000080"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>45</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4280163880</Color3uint8><token name="Material">288</token><Vector3 name="size"><X>14</X><Y>1</Y><Z>14</Z></Vector3><float name="Transparency">0.2</float><bool name="Neutral">true</bool><int name="Duration">0</int><bool name="AllowTeamChangeOnTouch">false</bool></Properties></Item><Item class="Folder" referent="RBX000081"><Properties><string name="Name">Dummies</string></Properties><Item class="Model" referent="RBX000014"><Properties><string name="Name">NEN AURA</string><Ref name="PrimaryPart">RBX000001</Ref></Properties><Item class="Humanoid" referent="RBX000012"><Properties><string name="Name">Humanoid</string><token name="RigType">0</token><float name="Health">500</float><float name="MaxHealth">500</float><float name="HipHeight">0</float><float name="WalkSpeed">0</float><float name="JumpPower">0</float><bool name="BreakJointsOnDeath">false</bool><bool name="RequiresNeck">false</bool><string name="DisplayName"> </string><token name="DisplayDistanceType">0</token><token name="HealthDisplayType">1</token></Properties></Item><Item class="StringValue" referent="RBX000013"><Properties><string name="Name">Skill</string><string name="Value">Nen</string></Properties></Item><Item class="Part" referent="RBX000001"><Properties><string name="Name">HumanoidRootPart</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>-40</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284139775</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">1</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="Motor6D" referent="RBX00000C"><Properties><string name="Name">RootJoint</string><CoordinateFrame name="C0"><X>0</X><Y>0</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000001</Ref><Ref name="Part1">RBX000002</Ref></Properties></Item></Item><Item class="Part" referent="RBX000002"><Properties><string name="Name">Torso</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>-40</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284139775</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="Motor6D" referent="RBX00000D"><Properties><string name="Name">Neck</string><CoordinateFrame name="C0"><X>0</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>-0.5</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000002</Ref><Ref name="Part1">RBX000007</Ref></Properties></Item><Item class="Motor6D" referent="RBX00000E"><Properties><string name="Name">Right Shoulder</string><CoordinateFrame name="C0"><X>1</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>-0.5</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000002</Ref><Ref name="Part1">RBX000008</Ref></Properties></Item><Item class="Motor6D" referent="RBX00000F"><Properties><string name="Name">Left Shoulder</string><CoordinateFrame name="C0"><X>-1</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0.5</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000002</Ref><Ref name="Part1">RBX000009</Ref></Properties></Item><Item class="Motor6D" referent="RBX000010"><Properties><string name="Name">Right Hip</string><CoordinateFrame name="C0"><X>1</X><Y>-1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0.5</X><Y>1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000002</Ref><Ref name="Part1">RBX00000A</Ref></Properties></Item><Item class="Motor6D" referent="RBX000011"><Properties><string name="Name">Left Hip</string><CoordinateFrame name="C0"><X>-1</X><Y>-1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>-0.5</X><Y>1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000002</Ref><Ref name="Part1">RBX00000B</Ref></Properties></Item></Item><Item class="Part" referent="RBX000007"><Properties><string name="Name">Head</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>-40</X><Y>4.5</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>1</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="SpecialMesh" referent="RBX000003"><Properties><string name="Name">Mesh</string><token name="MeshType">0</token><Vector3 name="Scale"><X>1.25</X><Y>1.25</Y><Z>1.25</Z></Vector3></Properties></Item><Item class="Decal" referent="RBX000004"><Properties><string name="Name">face</string><token name="Face">5</token><Content name="Texture"><url>rbxasset://textures/face.png</url></Content></Properties></Item><Item class="BillboardGui" referent="RBX000006"><Properties><string name="Name">Label</string><UDim2 name="Size"><XS>0</XS><XO>220</XO><YS>0</YS><YO>44</YO></UDim2><Vector3 name="StudsOffset"><X>0</X><Y>3.2</Y><Z>0</Z></Vector3><bool name="AlwaysOnTop">true</bool><float name="MaxDistance">250</float></Properties><Item class="TextLabel" referent="RBX000005"><Properties><string name="Name">T</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">NEN AURA
+DUMMY</string><Color3 name="TextColor3"><R>0.35294117647058826</R><G>0.7843137254901961</G><B>1.0</B></Color3><bool name="TextScaled">true</bool><float name="TextStrokeTransparency">0</float></Properties></Item></Item></Item><Item class="Part" referent="RBX000008"><Properties><string name="Name">Right Arm</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>-41.5</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX000009"><Properties><string name="Name">Left Arm</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>-38.5</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000A"><Properties><string name="Name">Right Leg</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>-40.5</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282137680</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX00000B"><Properties><string name="Name">Left Leg</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>-39.5</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282137680</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item></Item><Item class="Model" referent="RBX000028"><Properties><string name="Name">TRANS FORM</string><Ref name="PrimaryPart">RBX000015</Ref></Properties><Item class="Humanoid" referent="RBX000026"><Properties><string name="Name">Humanoid</string><token name="RigType">0</token><float name="Health">500</float><float name="MaxHealth">500</float><float name="HipHeight">0</float><float name="WalkSpeed">0</float><float name="JumpPower">0</float><bool name="BreakJointsOnDeath">false</bool><bool name="RequiresNeck">false</bool><string name="DisplayName"> </string><token name="DisplayDistanceType">0</token><token name="HealthDisplayType">1</token></Properties></Item><Item class="StringValue" referent="RBX000027"><Properties><string name="Name">Skill</string><string name="Value">Transform</string></Properties></Item><Item class="Part" referent="RBX000015"><Properties><string name="Name">HumanoidRootPart</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>-24</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4294955580</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">1</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="Motor6D" referent="RBX000020"><Properties><string name="Name">RootJoint</string><CoordinateFrame name="C0"><X>0</X><Y>0</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000015</Ref><Ref name="Part1">RBX000016</Ref></Properties></Item></Item><Item class="Part" referent="RBX000016"><Properties><string name="Name">Torso</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>-24</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4294955580</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="Motor6D" referent="RBX000021"><Properties><string name="Name">Neck</string><CoordinateFrame name="C0"><X>0</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>-0.5</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000016</Ref><Ref name="Part1">RBX00001B</Ref></Properties></Item><Item class="Motor6D" referent="RBX000022"><Properties><string name="Name">Right Shoulder</string><CoordinateFrame name="C0"><X>1</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>-0.5</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000016</Ref><Ref name="Part1">RBX00001C</Ref></Properties></Item><Item class="Motor6D" referent="RBX000023"><Properties><string name="Name">Left Shoulder</string><CoordinateFrame name="C0"><X>-1</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0.5</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000016</Ref><Ref name="Part1">RBX00001D</Ref></Properties></Item><Item class="Motor6D" referent="RBX000024"><Properties><string name="Name">Right Hip</string><CoordinateFrame name="C0"><X>1</X><Y>-1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0.5</X><Y>1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000016</Ref><Ref name="Part1">RBX00001E</Ref></Properties></Item><Item class="Motor6D" referent="RBX000025"><Properties><string name="Name">Left Hip</string><CoordinateFrame name="C0"><X>-1</X><Y>-1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>-0.5</X><Y>1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000016</Ref><Ref name="Part1">RBX00001F</Ref></Properties></Item></Item><Item class="Part" referent="RBX00001B"><Properties><string name="Name">Head</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>-24</X><Y>4.5</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>1</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="SpecialMesh" referent="RBX000017"><Properties><string name="Name">Mesh</string><token name="MeshType">0</token><Vector3 name="Scale"><X>1.25</X><Y>1.25</Y><Z>1.25</Z></Vector3></Properties></Item><Item class="Decal" referent="RBX000018"><Properties><string name="Name">face</string><token name="Face">5</token><Content name="Texture"><url>rbxasset://textures/face.png</url></Content></Properties></Item><Item class="BillboardGui" referent="RBX00001A"><Properties><string name="Name">Label</string><UDim2 name="Size"><XS>0</XS><XO>220</XO><YS>0</YS><YO>44</YO></UDim2><Vector3 name="StudsOffset"><X>0</X><Y>3.2</Y><Z>0</Z></Vector3><bool name="AlwaysOnTop">true</bool><float name="MaxDistance">250</float></Properties><Item class="TextLabel" referent="RBX000019"><Properties><string name="Name">T</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">TRANS FORM
+DUMMY</string><Color3 name="TextColor3"><R>1.0</R><G>0.8235294117647058</G><B>0.23529411764705882</B></Color3><bool name="TextScaled">true</bool><float name="TextStrokeTransparency">0</float></Properties></Item></Item></Item><Item class="Part" referent="RBX00001C"><Properties><string name="Name">Right Arm</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>-25.5</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX00001D"><Properties><string name="Name">Left Arm</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>-22.5</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX00001E"><Properties><string name="Name">Right Leg</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>-24.5</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282137680</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX00001F"><Properties><string name="Name">Left Leg</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>-23.5</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282137680</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item></Item><Item class="Model" referent="RBX00003C"><Properties><string name="Name">NEN CANNON</string><Ref name="PrimaryPart">RBX000029</Ref></Properties><Item class="Humanoid" referent="RBX00003A"><Properties><string name="Name">Humanoid</string><token name="RigType">0</token><float name="Health">500</float><float name="MaxHealth">500</float><float name="HipHeight">0</float><float name="WalkSpeed">0</float><float name="JumpPower">0</float><bool name="BreakJointsOnDeath">false</bool><bool name="RequiresNeck">false</bool><string name="DisplayName"> </string><token name="DisplayDistanceType">0</token><token name="HealthDisplayType">1</token></Properties></Item><Item class="StringValue" referent="RBX00003B"><Properties><string name="Name">Skill</string><string name="Value">Blast</string></Properties></Item><Item class="Part" referent="RBX000029"><Properties><string name="Name">HumanoidRootPart</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>-8</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282158335</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">1</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="Motor6D" referent="RBX000034"><Properties><string name="Name">RootJoint</string><CoordinateFrame name="C0"><X>0</X><Y>0</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000029</Ref><Ref name="Part1">RBX00002A</Ref></Properties></Item></Item><Item class="Part" referent="RBX00002A"><Properties><string name="Name">Torso</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>-8</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282158335</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="Motor6D" referent="RBX000035"><Properties><string name="Name">Neck</string><CoordinateFrame name="C0"><X>0</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>-0.5</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX00002A</Ref><Ref name="Part1">RBX00002F</Ref></Properties></Item><Item class="Motor6D" referent="RBX000036"><Properties><string name="Name">Right Shoulder</string><CoordinateFrame name="C0"><X>1</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>-0.5</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX00002A</Ref><Ref name="Part1">RBX000030</Ref></Properties></Item><Item class="Motor6D" referent="RBX000037"><Properties><string name="Name">Left Shoulder</string><CoordinateFrame name="C0"><X>-1</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0.5</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX00002A</Ref><Ref name="Part1">RBX000031</Ref></Properties></Item><Item class="Motor6D" referent="RBX000038"><Properties><string name="Name">Right Hip</string><CoordinateFrame name="C0"><X>1</X><Y>-1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0.5</X><Y>1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX00002A</Ref><Ref name="Part1">RBX000032</Ref></Properties></Item><Item class="Motor6D" referent="RBX000039"><Properties><string name="Name">Left Hip</string><CoordinateFrame name="C0"><X>-1</X><Y>-1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>-0.5</X><Y>1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX00002A</Ref><Ref name="Part1">RBX000033</Ref></Properties></Item></Item><Item class="Part" referent="RBX00002F"><Properties><string name="Name">Head</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>-8</X><Y>4.5</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>1</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="SpecialMesh" referent="RBX00002B"><Properties><string name="Name">Mesh</string><token name="MeshType">0</token><Vector3 name="Scale"><X>1.25</X><Y>1.25</Y><Z>1.25</Z></Vector3></Properties></Item><Item class="Decal" referent="RBX00002C"><Properties><string name="Name">face</string><token name="Face">5</token><Content name="Texture"><url>rbxasset://textures/face.png</url></Content></Properties></Item><Item class="BillboardGui" referent="RBX00002E"><Properties><string name="Name">Label</string><UDim2 name="Size"><XS>0</XS><XO>220</XO><YS>0</YS><YO>44</YO></UDim2><Vector3 name="StudsOffset"><X>0</X><Y>3.2</Y><Z>0</Z></Vector3><bool name="AlwaysOnTop">true</bool><float name="MaxDistance">250</float></Properties><Item class="TextLabel" referent="RBX00002D"><Properties><string name="Name">T</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">NEN CANNON
+DUMMY</string><Color3 name="TextColor3"><R>0.23529411764705882</R><G>0.5490196078431373</G><B>1.0</B></Color3><bool name="TextScaled">true</bool><float name="TextStrokeTransparency">0</float></Properties></Item></Item></Item><Item class="Part" referent="RBX000030"><Properties><string name="Name">Right Arm</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>-9.5</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX000031"><Properties><string name="Name">Left Arm</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>-6.5</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX000032"><Properties><string name="Name">Right Leg</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>-8.5</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282137680</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX000033"><Properties><string name="Name">Left Leg</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>-7.5</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282137680</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item></Item><Item class="Model" referent="RBX000050"><Properties><string name="Name">PHANTOM STRIKES</string><Ref name="PrimaryPart">RBX00003D</Ref></Properties><Item class="Humanoid" referent="RBX00004E"><Properties><string name="Name">Humanoid</string><token name="RigType">0</token><float name="Health">500</float><float name="MaxHealth">500</float><float name="HipHeight">0</float><float name="WalkSpeed">0</float><float name="JumpPower">0</float><bool name="BreakJointsOnDeath">false</bool><bool name="RequiresNeck">false</bool><string name="DisplayName"> </string><token name="DisplayDistanceType">0</token><token name="HealthDisplayType">1</token></Properties></Item><Item class="StringValue" referent="RBX00004F"><Properties><string name="Name">Skill</string><string name="Value">Phantom</string></Properties></Item><Item class="Part" referent="RBX00003D"><Properties><string name="Name">HumanoidRootPart</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>8</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4289354495</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">1</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="Motor6D" referent="RBX000048"><Properties><string name="Name">RootJoint</string><CoordinateFrame name="C0"><X>0</X><Y>0</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX00003D</Ref><Ref name="Part1">RBX00003E</Ref></Properties></Item></Item><Item class="Part" referent="RBX00003E"><Properties><string name="Name">Torso</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>8</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4289354495</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="Motor6D" referent="RBX000049"><Properties><string name="Name">Neck</string><CoordinateFrame name="C0"><X>0</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>-0.5</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX00003E</Ref><Ref name="Part1">RBX000043</Ref></Properties></Item><Item class="Motor6D" referent="RBX00004A"><Properties><string name="Name">Right Shoulder</string><CoordinateFrame name="C0"><X>1</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>-0.5</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX00003E</Ref><Ref name="Part1">RBX000044</Ref></Properties></Item><Item class="Motor6D" referent="RBX00004B"><Properties><string name="Name">Left Shoulder</string><CoordinateFrame name="C0"><X>-1</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0.5</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX00003E</Ref><Ref name="Part1">RBX000045</Ref></Properties></Item><Item class="Motor6D" referent="RBX00004C"><Properties><string name="Name">Right Hip</string><CoordinateFrame name="C0"><X>1</X><Y>-1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0.5</X><Y>1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX00003E</Ref><Ref name="Part1">RBX000046</Ref></Properties></Item><Item class="Motor6D" referent="RBX00004D"><Properties><string name="Name">Left Hip</string><CoordinateFrame name="C0"><X>-1</X><Y>-1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>-0.5</X><Y>1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX00003E</Ref><Ref name="Part1">RBX000047</Ref></Properties></Item></Item><Item class="Part" referent="RBX000043"><Properties><string name="Name">Head</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>8</X><Y>4.5</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>1</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="SpecialMesh" referent="RBX00003F"><Properties><string name="Name">Mesh</string><token name="MeshType">0</token><Vector3 name="Scale"><X>1.25</X><Y>1.25</Y><Z>1.25</Z></Vector3></Properties></Item><Item class="Decal" referent="RBX000040"><Properties><string name="Name">face</string><token name="Face">5</token><Content name="Texture"><url>rbxasset://textures/face.png</url></Content></Properties></Item><Item class="BillboardGui" referent="RBX000042"><Properties><string name="Name">Label</string><UDim2 name="Size"><XS>0</XS><XO>220</XO><YS>0</YS><YO>44</YO></UDim2><Vector3 name="StudsOffset"><X>0</X><Y>3.2</Y><Z>0</Z></Vector3><bool name="AlwaysOnTop">true</bool><float name="MaxDistance">250</float></Properties><Item class="TextLabel" referent="RBX000041"><Properties><string name="Name">T</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">PHANTOM STRIKES
+DUMMY</string><Color3 name="TextColor3"><R>0.6666666666666666</R><G>0.35294117647058826</G><B>1.0</B></Color3><bool name="TextScaled">true</bool><float name="TextStrokeTransparency">0</float></Properties></Item></Item></Item><Item class="Part" referent="RBX000044"><Properties><string name="Name">Right Arm</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>6.5</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX000045"><Properties><string name="Name">Left Arm</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>9.5</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX000046"><Properties><string name="Name">Right Leg</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>7.5</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282137680</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX000047"><Properties><string name="Name">Left Leg</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>8.5</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282137680</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item></Item><Item class="Model" referent="RBX000064"><Properties><string name="Name">METEOR SLAM</string><Ref name="PrimaryPart">RBX000051</Ref></Properties><Item class="Humanoid" referent="RBX000062"><Properties><string name="Name">Humanoid</string><token name="RigType">0</token><float name="Health">500</float><float name="MaxHealth">500</float><float name="HipHeight">0</float><float name="WalkSpeed">0</float><float name="JumpPower">0</float><bool name="BreakJointsOnDeath">false</bool><bool name="RequiresNeck">false</bool><string name="DisplayName"> </string><token name="DisplayDistanceType">0</token><token name="HealthDisplayType">1</token></Properties></Item><Item class="StringValue" referent="RBX000063"><Properties><string name="Name">Skill</string><string name="Value">Meteor</string></Properties></Item><Item class="Part" referent="RBX000051"><Properties><string name="Name">HumanoidRootPart</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>24</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4294922290</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">1</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="Motor6D" referent="RBX00005C"><Properties><string name="Name">RootJoint</string><CoordinateFrame name="C0"><X>0</X><Y>0</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000051</Ref><Ref name="Part1">RBX000052</Ref></Properties></Item></Item><Item class="Part" referent="RBX000052"><Properties><string name="Name">Torso</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>24</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4294922290</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="Motor6D" referent="RBX00005D"><Properties><string name="Name">Neck</string><CoordinateFrame name="C0"><X>0</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>-0.5</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000052</Ref><Ref name="Part1">RBX000057</Ref></Properties></Item><Item class="Motor6D" referent="RBX00005E"><Properties><string name="Name">Right Shoulder</string><CoordinateFrame name="C0"><X>1</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>-0.5</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000052</Ref><Ref name="Part1">RBX000058</Ref></Properties></Item><Item class="Motor6D" referent="RBX00005F"><Properties><string name="Name">Left Shoulder</string><CoordinateFrame name="C0"><X>-1</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0.5</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000052</Ref><Ref name="Part1">RBX000059</Ref></Properties></Item><Item class="Motor6D" referent="RBX000060"><Properties><string name="Name">Right Hip</string><CoordinateFrame name="C0"><X>1</X><Y>-1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0.5</X><Y>1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000052</Ref><Ref name="Part1">RBX00005A</Ref></Properties></Item><Item class="Motor6D" referent="RBX000061"><Properties><string name="Name">Left Hip</string><CoordinateFrame name="C0"><X>-1</X><Y>-1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>-0.5</X><Y>1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000052</Ref><Ref name="Part1">RBX00005B</Ref></Properties></Item></Item><Item class="Part" referent="RBX000057"><Properties><string name="Name">Head</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>24</X><Y>4.5</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>1</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="SpecialMesh" referent="RBX000053"><Properties><string name="Name">Mesh</string><token name="MeshType">0</token><Vector3 name="Scale"><X>1.25</X><Y>1.25</Y><Z>1.25</Z></Vector3></Properties></Item><Item class="Decal" referent="RBX000054"><Properties><string name="Name">face</string><token name="Face">5</token><Content name="Texture"><url>rbxasset://textures/face.png</url></Content></Properties></Item><Item class="BillboardGui" referent="RBX000056"><Properties><string name="Name">Label</string><UDim2 name="Size"><XS>0</XS><XO>220</XO><YS>0</YS><YO>44</YO></UDim2><Vector3 name="StudsOffset"><X>0</X><Y>3.2</Y><Z>0</Z></Vector3><bool name="AlwaysOnTop">true</bool><float name="MaxDistance">250</float></Properties><Item class="TextLabel" referent="RBX000055"><Properties><string name="Name">T</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">METEOR SLAM
+DUMMY</string><Color3 name="TextColor3"><R>1.0</R><G>0.3137254901960784</G><B>0.19607843137254902</B></Color3><bool name="TextScaled">true</bool><float name="TextStrokeTransparency">0</float></Properties></Item></Item></Item><Item class="Part" referent="RBX000058"><Properties><string name="Name">Right Arm</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>22.5</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX000059"><Properties><string name="Name">Left Arm</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>25.5</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX00005A"><Properties><string name="Name">Right Leg</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>23.5</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282137680</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX00005B"><Properties><string name="Name">Left Leg</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>24.5</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282137680</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item></Item><Item class="Model" referent="RBX000078"><Properties><string name="Name">SHADOW CLONES</string><Ref name="PrimaryPart">RBX000065</Ref></Properties><Item class="Humanoid" referent="RBX000076"><Properties><string name="Name">Humanoid</string><token name="RigType">0</token><float name="Health">500</float><float name="MaxHealth">500</float><float name="HipHeight">0</float><float name="WalkSpeed">0</float><float name="JumpPower">0</float><bool name="BreakJointsOnDeath">false</bool><bool name="RequiresNeck">false</bool><string name="DisplayName"> </string><token name="DisplayDistanceType">0</token><token name="HealthDisplayType">1</token></Properties></Item><Item class="StringValue" referent="RBX000077"><Properties><string name="Name">Skill</string><string name="Value">Clones</string></Properties></Item><Item class="Part" referent="RBX000065"><Properties><string name="Name">HumanoidRootPart</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>40</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4286119880</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">1</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="Motor6D" referent="RBX000070"><Properties><string name="Name">RootJoint</string><CoordinateFrame name="C0"><X>0</X><Y>0</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000065</Ref><Ref name="Part1">RBX000066</Ref></Properties></Item></Item><Item class="Part" referent="RBX000066"><Properties><string name="Name">Torso</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>40</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4286119880</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="Motor6D" referent="RBX000071"><Properties><string name="Name">Neck</string><CoordinateFrame name="C0"><X>0</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>-0.5</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>0</R11><R12>1</R12><R20>0</R20><R21>1</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000066</Ref><Ref name="Part1">RBX00006B</Ref></Properties></Item><Item class="Motor6D" referent="RBX000072"><Properties><string name="Name">Right Shoulder</string><CoordinateFrame name="C0"><X>1</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>-0.5</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000066</Ref><Ref name="Part1">RBX00006C</Ref></Properties></Item><Item class="Motor6D" referent="RBX000073"><Properties><string name="Name">Left Shoulder</string><CoordinateFrame name="C0"><X>-1</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0.5</X><Y>0.5</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000066</Ref><Ref name="Part1">RBX00006D</Ref></Properties></Item><Item class="Motor6D" referent="RBX000074"><Properties><string name="Name">Right Hip</string><CoordinateFrame name="C0"><X>1</X><Y>-1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0.5</X><Y>1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000066</Ref><Ref name="Part1">RBX00006E</Ref></Properties></Item><Item class="Motor6D" referent="RBX000075"><Properties><string name="Name">Left Hip</string><CoordinateFrame name="C0"><X>-1</X><Y>-1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><CoordinateFrame name="C1"><X>-0.5</X><Y>1</Y><Z>0</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Ref name="Part0">RBX000066</Ref><Ref name="Part1">RBX00006F</Ref></Properties></Item></Item><Item class="Part" referent="RBX00006B"><Properties><string name="Name">Head</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>40</X><Y>4.5</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>2</X><Y>1</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties><Item class="SpecialMesh" referent="RBX000067"><Properties><string name="Name">Mesh</string><token name="MeshType">0</token><Vector3 name="Scale"><X>1.25</X><Y>1.25</Y><Z>1.25</Z></Vector3></Properties></Item><Item class="Decal" referent="RBX000068"><Properties><string name="Name">face</string><token name="Face">5</token><Content name="Texture"><url>rbxasset://textures/face.png</url></Content></Properties></Item><Item class="BillboardGui" referent="RBX00006A"><Properties><string name="Name">Label</string><UDim2 name="Size"><XS>0</XS><XO>220</XO><YS>0</YS><YO>44</YO></UDim2><Vector3 name="StudsOffset"><X>0</X><Y>3.2</Y><Z>0</Z></Vector3><bool name="AlwaysOnTop">true</bool><float name="MaxDistance">250</float></Properties><Item class="TextLabel" referent="RBX000069"><Properties><string name="Name">T</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">SHADOW CLONES
+DUMMY</string><Color3 name="TextColor3"><R>0.47058823529411764</R><G>1.0</G><B>0.7843137254901961</B></Color3><bool name="TextScaled">true</bool><float name="TextStrokeTransparency">0</float></Properties></Item></Item></Item><Item class="Part" referent="RBX00006C"><Properties><string name="Name">Right Arm</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>38.5</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX00006D"><Properties><string name="Name">Left Arm</string><bool name="Anchored">false</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>41.5</X><Y>3</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293970080</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX00006E"><Properties><string name="Name">Right Leg</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>39.5</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282137680</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item><Item class="Part" referent="RBX00006F"><Properties><string name="Name">Left Leg</string><bool name="Anchored">false</bool><bool name="CanCollide">true</bool><CoordinateFrame name="CFrame"><X>40.5</X><Y>1</Y><Z>0</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282137680</Color3uint8><token name="Material">272</token><Vector3 name="size"><X>1</X><Y>2</Y><Z>1</Z></Vector3><float name="Transparency">0</float><token name="TopSurface">0</token><token name="BottomSurface">0</token></Properties></Item></Item></Item><Item class="Folder" referent="RBX000082"><Properties><string name="Name">Pads</string></Properties><Item class="Part" referent="RBX000079"><Properties><string name="Name">Pad0</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>-40</X><Y>0.25</Y><Z>0</Z><R00>0</R00><R01>-1</R01><R02>0</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284139775</Color3uint8><token name="Material">288</token><Vector3 name="size"><X>0.4</X><Y>12</Y><Z>12</Z></Vector3><float name="Transparency">0.35</float><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="shape">2</token></Properties></Item><Item class="Part" referent="RBX00007A"><Properties><string name="Name">Pad1</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>-24</X><Y>0.25</Y><Z>0</Z><R00>0</R00><R01>-1</R01><R02>0</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4294955580</Color3uint8><token name="Material">288</token><Vector3 name="size"><X>0.4</X><Y>12</Y><Z>12</Z></Vector3><float name="Transparency">0.35</float><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="shape">2</token></Properties></Item><Item class="Part" referent="RBX00007B"><Properties><string name="Name">Pad2</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>-8</X><Y>0.25</Y><Z>0</Z><R00>0</R00><R01>-1</R01><R02>0</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282158335</Color3uint8><token name="Material">288</token><Vector3 name="size"><X>0.4</X><Y>12</Y><Z>12</Z></Vector3><float name="Transparency">0.35</float><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="shape">2</token></Properties></Item><Item class="Part" referent="RBX00007C"><Properties><string name="Name">Pad3</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>8</X><Y>0.25</Y><Z>0</Z><R00>0</R00><R01>-1</R01><R02>0</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4289354495</Color3uint8><token name="Material">288</token><Vector3 name="size"><X>0.4</X><Y>12</Y><Z>12</Z></Vector3><float name="Transparency">0.35</float><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="shape">2</token></Properties></Item><Item class="Part" referent="RBX00007D"><Properties><string name="Name">Pad4</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>24</X><Y>0.25</Y><Z>0</Z><R00>0</R00><R01>-1</R01><R02>0</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4294922290</Color3uint8><token name="Material">288</token><Vector3 name="size"><X>0.4</X><Y>12</Y><Z>12</Z></Vector3><float name="Transparency">0.35</float><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="shape">2</token></Properties></Item><Item class="Part" referent="RBX00007E"><Properties><string name="Name">Pad5</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><CoordinateFrame name="CFrame"><X>40</X><Y>0.25</Y><Z>0</Z><R00>0</R00><R01>-1</R01><R02>0</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4286119880</Color3uint8><token name="Material">288</token><Vector3 name="size"><X>0.4</X><Y>12</Y><Z>12</Z></Vector3><float name="Transparency">0.35</float><token name="TopSurface">0</token><token name="BottomSurface">0</token><token name="shape">2</token></Properties></Item></Item></Item>
+<Item class="Lighting" referent="RBX000088"><Properties><string name="Name">Lighting</string><Color3 name="Ambient"><R>0.18</R><G>0.2</G><B>0.3</B></Color3><Color3 name="OutdoorAmbient"><R>0.2</R><G>0.22</G><B>0.34</B></Color3><float name="Brightness">1.5</float><float name="ClockTime">20.5</float><float name="ExposureCompensation">0.1</float></Properties><Item class="Atmosphere" referent="RBX000084"><Properties><string name="Name">Atmosphere</string><float name="Density">0.3</float><float name="Offset">0.2</float><Color3 name="Color"><R>0.45</R><G>0.5</G><B>0.75</B></Color3><Color3 name="Decay"><R>0.1</R><G>0.12</G><B>0.25</B></Color3><float name="Glare">0</float><float name="Haze">1.2</float></Properties></Item><Item class="BloomEffect" referent="RBX000085"><Properties><string name="Name">Bloom</string><float name="Intensity">0.9</float><float name="Size">28</float><float name="Threshold">0.9</float></Properties></Item><Item class="ColorCorrectionEffect" referent="RBX000086"><Properties><string name="Name">Color</string><float name="Contrast">0.12</float><float name="Saturation">0.15</float><bool name="Enabled">true</bool></Properties></Item><Item class="SunRaysEffect" referent="RBX000087"><Properties><string name="Name">SunRays</string><float name="Intensity">0.08</float><float name="Spread">0.6</float></Properties></Item></Item>
+<Item class="ReplicatedStorage" referent="RBX00009B"><Properties><string name="Name">ReplicatedStorage</string></Properties><Item class="Folder" referent="RBX000097"><Properties><string name="Name">Remotes</string></Properties><Item class="RemoteEvent" referent="RBX000093"><Properties><string name="Name">Cast</string></Properties></Item><Item class="RemoteEvent" referent="RBX000094"><Properties><string name="Name">Play</string></Properties></Item><Item class="RemoteEvent" referent="RBX000095"><Properties><string name="Name">Showcase</string></Properties></Item><Item class="RemoteEvent" referent="RBX000096"><Properties><string name="Name">Dmg</string></Properties></Item></Item><Item class="Folder" referent="RBX000092"><Properties><string name="Name">SFX</string></Properties><Item class="Sound" referent="RBX000089"><Properties><string name="Name">Charge</string><Content name="SoundId"><url>rbxasset://sounds/bass.wav</url></Content><float name="Volume">0.8</float><float name="RollOffMaxDistance">220</float></Properties></Item><Item class="Sound" referent="RBX00008A"><Properties><string name="Name">Boom</string><Content name="SoundId"><url>rbxasset://sounds/impact_explosion_03.mp3</url></Content><float name="Volume">1</float><float name="RollOffMaxDistance">220</float></Properties></Item><Item class="Sound" referent="RBX00008B"><Properties><string name="Name">Zap</string><Content name="SoundId"><url>rbxasset://sounds/electronicpingshort.wav</url></Content><float name="Volume">0.8</float><float name="RollOffMaxDistance">220</float></Properties></Item><Item class="Sound" referent="RBX00008C"><Properties><string name="Name">Whoosh</string><Content name="SoundId"><url>rbxasset://sounds/swordlunge.wav</url></Content><float name="Volume">0.9</float><float name="RollOffMaxDistance">220</float></Properties></Item><Item class="Sound" referent="RBX00008D"><Properties><string name="Name">Hit</string><Content name="SoundId"><url>rbxasset://sounds/kerplunk.wav</url></Content><float name="Volume">1</float><float name="RollOffMaxDistance">220</float></Properties></Item><Item class="Sound" referent="RBX00008E"><Properties><string name="Name">Stomp</string><Content name="SoundId"><url>rbxasset://sounds/kerplunk.wav</url></Content><float name="Volume">1.2</float><float name="RollOffMaxDistance">220</float></Properties></Item><Item class="Sound" referent="RBX00008F"><Properties><string name="Name">Shatter</string><Content name="SoundId"><url>rbxasset://sounds/glassbreak.wav</url></Content><float name="Volume">0.9</float><float name="RollOffMaxDistance">220</float></Properties></Item><Item class="Sound" referent="RBX000090"><Properties><string name="Name">Victory</string><Content name="SoundId"><url>rbxasset://sounds/victory.wav</url></Content><float name="Volume">0.7</float><float name="RollOffMaxDistance">220</float></Properties></Item><Item class="Sound" referent="RBX000091"><Properties><string name="Name">Jump</string><Content name="SoundId"><url>rbxasset://sounds/action_jump.mp3</url></Content><float name="Volume">0.8</float><float name="RollOffMaxDistance">220</float></Properties></Item></Item><Item class="ModuleScript" referent="RBX000098"><Properties><string name="Name">Anim</string><ProtectedString name="Source"><![CDATA[--!nonstrict
+-- Procedural animation engine: works on R6 and R15 rigs (players, dummies, clones)
+local RunService = game:GetService("RunService")
+local Anim = {}
+local rigs = {}
+local V, ZERO = Vector3.new, Vector3.zero
+
+local MAP = {
+	RootJoint = "Root", Waist = "Waist", Neck = "Neck",
+	RightShoulder = "RS", LeftShoulder = "LS", RightElbow = "RE", LeftElbow = "LE",
+	RightHip = "RH", LeftHip = "LH", RightKnee = "RK", LeftKnee = "LK",
+}
+
+function Anim.Attach(model, mode)
+	local st = rigs[model]
+	if st then
+		if mode then st.mode = mode end
+		return st
+	end
+	st = {model = model, motors = {}, cur = {}, act = nil, phase = 0, mode = mode or "idle"}
+	for _, d in model:GetDescendants() do
+		if d:IsA("Motor6D") then
+			local j = MAP[(d.Name:gsub(" ", ""))]
+			if j and not st.motors[j] then
+				local c0 = d:GetAttribute("OrigC0")
+				if not c0 then
+					c0 = d.C0
+					d:SetAttribute("OrigC0", c0)
+				end
+				st.motors[j] = {m = d, c0 = c0}
+			end
+		end
+	end
+	st.hum = model:FindFirstChildOfClass("Humanoid")
+	st.root = model:FindFirstChild("HumanoidRootPart")
+	rigs[model] = st
+	return st
+end
+
+function Anim.Length(frames)
+	return frames[#frames][1]
+end
+
+function Anim.Play(model, frames, opts)
+	local st = Anim.Attach(model)
+	opts = opts or {}
+	local used = {}
+	for _, f in frames do
+		for j in f[2] do used[j] = true end
+	end
+	st.act = {frames = frames, t = 0, fade = math.max(opts.fade or 0.1, 0.05), hold = opts.hold or false, used = used}
+end
+
+function Anim.Stop(model)
+	local st = rigs[model]
+	if st and st.act then
+		st.act.hold = false
+		st.act.t = math.max(st.act.t, st.act.frames[#st.act.frames][1])
+	end
+end
+
+local function wrap(x)
+	return ((x + 180) % 360) - 180
+end
+
+local function sampleFrames(frames, t)
+	if t <= frames[1][1] then return frames[1][2] end
+	for i = 2, #frames do
+		local f0, f1 = frames[i - 1], frames[i]
+		if t <= f1[1] then
+			local a = (t - f0[1]) / math.max(f1[1] - f0[1], 1e-4)
+			a = a * a * (3 - 2 * a)
+			local out = {}
+			for j, v in f1[2] do
+				out[j] = (f0[2][j] or ZERO):Lerp(v, a)
+			end
+			for j, v in f0[2] do
+				if not f1[2][j] then out[j] = v:Lerp(ZERO, a) end
+			end
+			return out
+		end
+	end
+	return frames[#frames][2]
+end
+
+local function basePose(st, dt, now)
+	local p = {}
+	local sin, cos, max = math.sin, math.cos, math.max
+	local speed, grounded, vy = 0, true, 0
+	if st.mode == "player" and st.root and st.hum then
+		local v = st.root.AssemblyLinearVelocity
+		speed = Vector3.new(v.X, 0, v.Z).Magnitude
+		vy = v.Y
+		grounded = st.hum.FloorMaterial ~= Enum.Material.Air
+	end
+	local sprint = st.model:GetAttribute("Sprint")
+	if not grounded then
+		if vy > 2 then
+			p.RS = V(160, 0, 20) p.LS = V(160, 0, -20) p.RE = V(20, 0, 0) p.LE = V(20, 0, 0)
+			p.RH = V(45, 0, 4) p.LH = V(-15, 0, -4) p.RK = V(-20, 0, 0) p.LK = V(-60, 0, 0) p.Root = V(-8, 0, 0)
+		else
+			p.RS = V(30, 0, 75) p.LS = V(30, 0, -75) p.RH = V(20, 0, 10) p.LH = V(-10, 0, -10)
+			p.RK = V(-30, 0, 0) p.LK = V(-20, 0, 0)
+		end
+	elseif sprint and speed > 6 then
+		-- Hunter style run: body leaning, both arms swept back, long strides
+		st.phase += dt * 15
+		local s, c = sin(st.phase), cos(st.phase)
+		p.Root = V(-32, 0, 0) p.Waist = V(-6, 0, 0) p.Neck = V(30, 0, 0)
+		p.RS = V(-88 + s * 7, 0, 8) p.LS = V(-88 - s * 7, 0, -8)
+		p.RE = V(14, 0, 0) p.LE = V(14, 0, 0)
+		p.RH = V(s * 72 - 6, 0, 4) p.LH = V(-s * 72 - 6, 0, -4)
+		p.RK = V(-max(0, c) * 95 - 8, 0, 0) p.LK = V(-max(0, -c) * 95 - 8, 0, 0)
+	elseif speed > 1 then
+		st.phase += dt * (6 + speed * 0.45)
+		local s, c = sin(st.phase), cos(st.phase)
+		p.Root = V(-6, 0, 0)
+		p.RS = V(-s * 38, 0, 6) p.LS = V(s * 38, 0, -6) p.RE = V(18, 0, 0) p.LE = V(18, 0, 0)
+		p.RH = V(s * 40, 0, 3) p.LH = V(-s * 40, 0, -3)
+		p.RK = V(-max(0, c) * 55, 0, 0) p.LK = V(-max(0, -c) * 55, 0, 0)
+	else
+		local b = sin(now * 2.2)
+		p.Root = V(b * 1.2, 0, 0) p.Waist = V(b * 1.2, 0, 0) p.Neck = V(-b, 0, 0)
+		p.RS = V(b * 3, 0, 7 + b) p.LS = V(b * 3, 0, -7 - b) p.RE = V(6, 0, 0) p.LE = V(6, 0, 0)
+		p.RH = V(0, 0, 3) p.LH = V(0, 0, -3)
+	end
+	return p
+end
+
+local function apply(st, pose)
+	for j, info in st.motors do
+		local v = pose[j] or ZERO
+		local p = info.c0.Position
+		local rot = CFrame.Angles(math.rad(v.X), math.rad(v.Y), math.rad(v.Z))
+		info.m.C0 = CFrame.new(p) * rot * CFrame.new(-p) * info.c0
+	end
+end
+
+RunService.RenderStepped:Connect(function(dt)
+	local now = os.clock()
+	for model, st in rigs do
+		if not model.Parent then
+			rigs[model] = nil
+			continue
+		end
+		local target = basePose(st, dt, now)
+		local k = math.min(1, dt * 14)
+		for j in st.motors do
+			st.cur[j] = (st.cur[j] or ZERO):Lerp(target[j] or ZERO, k)
+		end
+		local final = st.cur
+		local act = st.act
+		if act then
+			act.t += dt
+			local total = act.frames[#act.frames][1]
+			local w = 1
+			if act.t < act.fade then w = act.t / act.fade end
+			if not act.hold and act.t > total then
+				w = 1 - (act.t - total) / act.fade
+				if w <= 0 then
+					st.act = nil
+					act = nil
+				end
+			end
+			if act then
+				w = math.clamp(w, 0, 1)
+				local s = sampleFrames(act.frames, math.min(act.t, total))
+				final = {}
+				for j, v in st.cur do
+					if act.used[j] then
+						local a = s[j] or ZERO
+						final[j] = v:Lerp(V(wrap(a.X), wrap(a.Y), wrap(a.Z)), w)
+					else
+						final[j] = v
+					end
+				end
+			end
+		end
+		apply(st, final)
+	end
+end)
+
+return Anim
+]]></ProtectedString></Properties></Item><Item class="ModuleScript" referent="RBX000099"><Properties><string name="Name">VFX</string><ProtectedString name="Source"><![CDATA[--!nonstrict
+local TweenService = game:GetService("TweenService")
+local Debris = game:GetService("Debris")
+local RS = game:GetService("ReplicatedStorage")
+local VFX = {}
+local V = Vector3.new
+
+local folder = workspace:FindFirstChild("Effects")
+if not folder then
+	folder = Instance.new("Folder")
+	folder.Name = "Effects"
+	folder.Parent = workspace
+end
+VFX.Folder = folder
+
+local rp = RaycastParams.new()
+rp.FilterType = Enum.RaycastFilterType.Exclude
+
+local function mk(size, cf, color, shape, trans, mat)
+	local p = Instance.new("Part")
+	p.Anchored = true
+	p.CanCollide = false
+	p.CanTouch = false
+	p.CanQuery = false
+	p.CastShadow = false
+	p.Size = size
+	p.CFrame = cf
+	p.Color = color
+	p.Material = mat or Enum.Material.Neon
+	p.Shape = shape or Enum.PartType.Block
+	p.Transparency = trans or 0
+	p.Parent = folder
+	return p
+end
+
+local function tw(obj, t, props, style, dir)
+	local tween = TweenService:Create(obj, TweenInfo.new(t, style or Enum.EasingStyle.Quad, dir or Enum.EasingDirection.Out), props)
+	tween:Play()
+	return tween
+end
+VFX.mk, VFX.tw = mk, tw
+
+function VFX.GroundAt(pos)
+	rp.FilterDescendantsInstances = {folder}
+	local r = workspace:Raycast(pos + V(0, 4, 0), V(0, -80, 0), rp)
+	return r and (r.Position + V(0, 0.1, 0)) or (pos - V(0, 3, 0))
+end
+
+function VFX.Ground(model)
+	local root = model:FindFirstChild("HumanoidRootPart")
+	if not root then return V(0, 0, 0) end
+	rp.FilterDescendantsInstances = {model, folder}
+	local r = workspace:Raycast(root.Position, V(0, -14, 0), rp)
+	return r and (r.Position + V(0, 0.1, 0)) or (root.Position - V(0, 3, 0))
+end
+
+function VFX.Sound(name, parent, vol, pitch)
+	local sfx = RS:FindFirstChild("SFX")
+	local tpl = sfx and sfx:FindFirstChild(name)
+	if not tpl or not parent then return end
+	local s = tpl:Clone()
+	s.Volume = (vol or 1) * tpl.Volume
+	s.PlaybackSpeed = (pitch or 1) * (0.94 + math.random() * 0.12)
+	s.Parent = parent
+	s:Play()
+	Debris:AddItem(s, 6)
+end
+
+function VFX.Ring(pos, color, d0, d1, dur, thick)
+	thick = thick or 0.4
+	local p = mk(V(thick, d0, d0), CFrame.new(pos) * CFrame.Angles(0, 0, math.pi / 2), color, Enum.PartType.Cylinder, 0.1)
+	tw(p, dur, {Size = V(thick, d1, d1), Transparency = 1})
+	Debris:AddItem(p, dur + 0.1)
+end
+
+function VFX.Sphere(pos, color, d0, d1, dur, trans)
+	local p = mk(V(d0, d0, d0), CFrame.new(pos), color, Enum.PartType.Ball, trans or 0.2)
+	tw(p, dur, {Size = V(d1, d1, d1), Transparency = 1})
+	Debris:AddItem(p, dur + 0.1)
+	return p
+end
+
+function VFX.Orb(color, d)
+	return mk(V(d, d, d), CFrame.new(0, -500, 0), color, Enum.PartType.Ball, 0.1)
+end
+
+function VFX.Pillar(pos, color, h, w, dur)
+	local p = mk(V(h, w, w), CFrame.new(pos + V(0, h / 2, 0)) * CFrame.Angles(0, 0, math.pi / 2), color, Enum.PartType.Cylinder, 0.15)
+	tw(p, dur, {Size = V(h, 0.5, 0.5), Transparency = 1})
+	Debris:AddItem(p, dur + 0.1)
+end
+
+function VFX.Burst(pos, color, count, speed, size)
+	local p = Instance.new("Part")
+	p.Anchored = true
+	p.CanCollide = false
+	p.CanQuery = false
+	p.Transparency = 1
+	p.Size = V(1, 1, 1)
+	p.Position = pos
+	p.Parent = folder
+	local e = Instance.new("ParticleEmitter")
+	e.Color = ColorSequence.new(color)
+	e.LightEmission = 1
+	e.Size = NumberSequence.new({NumberSequenceKeypoint.new(0, size or 1.5), NumberSequenceKeypoint.new(1, 0)})
+	e.Lifetime = NumberRange.new(0.4, 0.9)
+	e.Speed = NumberRange.new((speed or 40) * 0.5, speed or 40)
+	e.SpreadAngle = Vector2.new(180, 180)
+	e.Rate = 0
+	e.Drag = 3
+	e.Parent = p
+	e:Emit(count)
+	Debris:AddItem(p, 1.5)
+end
+
+function VFX.Dust(pos)
+	VFX.Burst(pos, Color3.fromRGB(200, 200, 200), 3, 10, 1.3)
+end
+
+function VFX.Cracks(pos, radius, color, dur)
+	for i = 1, 14 do
+		local ang = (i / 14) * math.pi * 2 + math.random() * 0.3
+		local len = radius * (0.5 + math.random() * 0.6)
+		local dir = V(math.cos(ang), 0, math.sin(ang))
+		local mid = pos + dir * (len / 2)
+		local p = mk(V(0.6, 0.12, 0.5), CFrame.lookAt(pos + dir * 0.25, pos + dir * 5), color)
+		tw(p, 0.25, {Size = V(0.6, 0.12, len), CFrame = CFrame.lookAt(mid, mid + dir)})
+		task.delay(0.25, function() tw(p, dur, {Transparency = 1}) end)
+		Debris:AddItem(p, dur + 0.5)
+	end
+end
+
+function VFX.Rocks(pos, count, power)
+	for i = 1, count do
+		local s = 0.6 + math.random() * 1.6
+		local p = Instance.new("Part")
+		p.Size = V(s, s * 0.8, s)
+		p.Material = Enum.Material.Slate
+		p.Color = Color3.fromRGB(90, 85, 80)
+		p.CFrame = CFrame.new(pos + V(math.random(-6, 6), 1, math.random(-6, 6))) * CFrame.Angles(math.random() * 6, math.random() * 6, 0)
+		p.CanTouch = false
+		p.Parent = folder
+		p.AssemblyLinearVelocity = V(math.random(-25, 25), power * (0.6 + math.random() * 0.7), math.random(-25, 25))
+		p.AssemblyAngularVelocity = V(math.random(-8, 8), math.random(-8, 8), math.random(-8, 8))
+		Debris:AddItem(p, 2.5 + math.random())
+	end
+end
+
+function VFX.Afterimage(model, color, dur)
+	for _, d in model:GetChildren() do
+		if d:IsA("BasePart") and d.Name ~= "HumanoidRootPart" and d.Transparency < 1 then
+			local g = mk(d.Size, d.CFrame, color, Enum.PartType.Block, 0.35)
+			tw(g, dur, {Transparency = 1, Size = d.Size * 1.15})
+			Debris:AddItem(g, dur + 0.1)
+		end
+	end
+end
+
+function VFX.Bolt(a, b, color, thick, segs)
+	segs = segs or 7
+	thick = thick or 0.25
+	local prev = a
+	for i = 1, segs do
+		local nxt = a:Lerp(b, i / segs)
+		if i < segs then
+			nxt = nxt + V(math.random() - 0.5, math.random() - 0.5, math.random() - 0.5) * ((b - a).Magnitude / segs) * 1.2
+		end
+		local d = (nxt - prev).Magnitude
+		if d > 0.05 then
+			local p = mk(V(thick, thick, d), CFrame.lookAt(prev:Lerp(nxt, 0.5), nxt), color)
+			tw(p, 0.25, {Transparency = 1, Size = V(0.02, 0.02, d)})
+			Debris:AddItem(p, 0.35)
+		end
+		prev = nxt
+	end
+end
+
+function VFX.Aura(model, c1, c2)
+	local root = model:FindFirstChild("HumanoidRootPart")
+	local torso = model:FindFirstChild("UpperTorso") or model:FindFirstChild("Torso") or root
+	local handle = {alive = true}
+	if not torso then
+		function handle.Destroy() handle.alive = false end
+		return handle
+	end
+	local list = {}
+	local function add(i) list[#list + 1] = i return i end
+
+	local fl = add(Instance.new("ParticleEmitter"))
+	fl.Color = ColorSequence.new(c1, c2 or c1)
+	fl.LightEmission = 1
+	fl.Rate = 90
+	fl.Lifetime = NumberRange.new(0.8, 1.3)
+	fl.Speed = NumberRange.new(4, 8)
+	fl.SpreadAngle = Vector2.new(12, 12)
+	fl.Acceleration = V(0, 14, 0)
+	fl.Size = NumberSequence.new({NumberSequenceKeypoint.new(0, 4), NumberSequenceKeypoint.new(1, 0)})
+	fl.Transparency = NumberSequence.new({NumberSequenceKeypoint.new(0, 0.2), NumberSequenceKeypoint.new(1, 1)})
+	fl.Parent = torso
+
+	local sp = add(Instance.new("ParticleEmitter"))
+	sp.Color = ColorSequence.new(c2 or c1)
+	sp.LightEmission = 1
+	sp.Rate = 25
+	sp.Lifetime = NumberRange.new(0.6, 1.2)
+	sp.Speed = NumberRange.new(12, 24)
+	sp.SpreadAngle = Vector2.new(35, 35)
+	sp.Size = NumberSequence.new(0.35)
+	sp.Parent = torso
+
+	local light = add(Instance.new("PointLight"))
+	light.Color = c1
+	light.Brightness = 3
+	light.Range = 18
+	light.Parent = torso
+
+	local hl = add(Instance.new("Highlight"))
+	hl.FillColor = c1
+	hl.OutlineColor = c2 or c1
+	hl.FillTransparency = 0.8
+	hl.OutlineTransparency = 0.15
+	hl.Parent = model
+
+	function handle.Destroy()
+		handle.alive = false
+		for _, i in list do i:Destroy() end
+	end
+	task.spawn(function()
+		while handle.alive and model.Parent do
+			VFX.Ring(VFX.Ground(model), c1, 2, 12, 0.7, 0.25)
+			task.wait(0.5)
+		end
+	end)
+	return handle
+end
+
+function VFX.DamageText(pos, amt)
+	local p = Instance.new("Part")
+	p.Anchored = true
+	p.CanCollide = false
+	p.CanQuery = false
+	p.Transparency = 1
+	p.Size = V(0.2, 0.2, 0.2)
+	p.Position = pos
+	p.Parent = folder
+	local bb = Instance.new("BillboardGui")
+	bb.Size = UDim2.fromOffset(120, 50)
+	bb.AlwaysOnTop = true
+	bb.Parent = p
+	local l = Instance.new("TextLabel")
+	l.Size = UDim2.fromScale(1, 1)
+	l.BackgroundTransparency = 1
+	l.Text = tostring(amt)
+	l.TextColor3 = Color3.fromRGB(255, 220, 80)
+	l.TextStrokeTransparency = 0
+	l.Font = Enum.Font.GothamBlack
+	l.TextScaled = true
+	l.Parent = bb
+	tw(p, 0.9, {Position = pos + V(0, 5, 0)})
+	tw(l, 0.9, {TextTransparency = 1, TextStrokeTransparency = 1})
+	Debris:AddItem(p, 1)
+end
+
+return VFX
+]]></ProtectedString></Properties></Item><Item class="ModuleScript" referent="RBX00009A"><Properties><string name="Name">Skills</string><ProtectedString name="Source"><![CDATA[--!nonstrict
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+local RunService = game:GetService("RunService")
+local Lighting = game:GetService("Lighting")
+local Debris = game:GetService("Debris")
+local Anim = require(script.Parent:WaitForChild("Anim"))
+local VFX = require(script.Parent:WaitForChild("VFX"))
+
+local lp = Players.LocalPlayer
+local cam = workspace.CurrentCamera
+local V = Vector3.new
+local Skills, S = {}, {}
+local auras = setmetatable({}, {__mode = "k"})
+
+local COL = {
+	nen = Color3.fromRGB(90, 200, 255), gold = Color3.fromRGB(255, 210, 60),
+	red = Color3.fromRGB(255, 70, 50), white = Color3.new(1, 1, 1),
+	purple = Color3.fromRGB(170, 90, 255), smoke = Color3.fromRGB(120, 120, 130),
+}
+
+------------------------------------------------------------------ helpers
+local function me(rig) return rig ~= nil and rig == lp.Character end
+
+local function shake(rig, mag, dur)
+	local mine = lp.Character
+	local mr = mine and mine:FindFirstChild("HumanoidRootPart")
+	local rr = rig and rig:FindFirstChild("HumanoidRootPart")
+	local hum = mine and mine:FindFirstChildOfClass("Humanoid")
+	if not (mr and rr and hum) then return end
+	local f0 = math.clamp(1 - (mr.Position - rr.Position).Magnitude / 90, 0, 1)
+	if f0 <= 0 then return end
+	local t0 = os.clock()
+	task.spawn(function()
+		while os.clock() - t0 < dur do
+			local f = (1 - (os.clock() - t0) / dur) * f0 * mag
+			hum.CameraOffset = V((math.random() - 0.5) * f, (math.random() - 0.5) * f, 0)
+			RunService.RenderStepped:Wait()
+		end
+		hum.CameraOffset = V(0, 0, 0)
+	end)
+end
+
+local function fov(v, dur)
+	TweenService:Create(cam, TweenInfo.new(dur, Enum.EasingStyle.Quad), {FieldOfView = v}):Play()
+end
+
+local function flash(color, dur)
+	local cc = Instance.new("ColorCorrectionEffect")
+	cc.Brightness = 0.7
+	cc.TintColor = color
+	cc.Parent = Lighting
+	local t = TweenService:Create(cc, TweenInfo.new(dur), {Brightness = 0})
+	t:Play()
+	t.Completed:Connect(function() cc:Destroy() end)
+end
+
+local function camBegin() cam.CameraType = Enum.CameraType.Scriptable end
+local function camEnd()
+	cam.CameraType = Enum.CameraType.Custom
+	fov(70, 0.4)
+end
+local function camMove(cf, dur, fv, style)
+	local t = TweenService:Create(cam, TweenInfo.new(dur, style or Enum.EasingStyle.Sine, Enum.EasingDirection.InOut), {CFrame = cf, FieldOfView = fv or 70})
+	t:Play()
+	t.Completed:Wait()
+end
+
+------------------------------------------------------------------ keyframes
+local function mirror(frames)
+	local out = {}
+	for _, f in frames do
+		local np = {}
+		for j, v in f[2] do
+			local m = j
+			if #j == 2 then
+				m = (j:sub(1, 1) == "R" and "L" or "R") .. j:sub(2)
+			end
+			np[m] = V(v.X, -v.Y, -v.Z)
+		end
+		out[#out + 1] = {f[1], np}
+	end
+	return out
+end
+
+local F = {}
+local NENP = {Root = V(-4, 0, 0), Waist = V(-6, 0, 0), Neck = V(14, 0, 0), RS = V(20, 0, 70), LS = V(20, 0, -70), RE = V(35, 0, 0), LE = V(35, 0, 0), RH = V(6, 0, 12), LH = V(6, 0, -12), RK = V(-10, 0, 0), LK = V(-10, 0, 0)}
+F.Nen = {
+	{0, {}},
+	{0.35, {Root = V(6, 0, 0), Waist = V(6, 0, 0), Neck = V(-8, 0, 0), RS = V(10, 0, 40), LS = V(10, 0, -40), RE = V(30, 0, 0), LE = V(30, 0, 0), RH = V(14, 0, 14), LH = V(14, 0, -14), RK = V(-24, 0, 0), LK = V(-24, 0, 0)}},
+	{0.8, {Root = V(-6, 0, 0), Waist = V(-10, 0, 0), Neck = V(20, 0, 0), RS = V(30, 0, 95), LS = V(30, 0, -95), RE = V(15, 0, 0), LE = V(15, 0, 0), RH = V(10, 0, 18), LH = V(10, 0, -18), RK = V(-18, 0, 0), LK = V(-18, 0, 0)}},
+	{1.3, NENP},
+}
+F.Release = {{0, {}}, {0.3, {RS = V(0, 0, 20), LS = V(0, 0, -20), Waist = V(8, 0, 0)}}, {0.5, {}}}
+
+local TA = {Root = V(10, 0, 0), Waist = V(18, 0, 0), Neck = V(-14, 0, 0), RS = V(-25, 0, 32), LS = V(-25, 0, -32), RE = V(95, 0, 0), LE = V(95, 0, 0), RH = V(20, 0, 20), LH = V(20, 0, -20), RK = V(-36, 0, 0), LK = V(-36, 0, 0)}
+local TB = {Root = V(16, 0, 0), Waist = V(24, 0, 0), Neck = V(-18, 0, 0), RS = V(-35, 0, 40), LS = V(-35, 0, -40), RE = V(105, 0, 0), LE = V(105, 0, 0), RH = V(24, 0, 24), LH = V(24, 0, -24), RK = V(-42, 0, 0), LK = V(-42, 0, 0)}
+local TC = {Root = V(-12, 0, 0), Waist = V(-18, 0, 0), Neck = V(32, 0, 0), RS = V(45, 0, 125), LS = V(45, 0, -125), RE = V(10, 0, 0), LE = V(10, 0, 0), RH = V(8, 0, 22), LH = V(8, 0, -22), RK = V(-6, 0, 0), LK = V(-6, 0, 0)}
+F.Transform = {{0, {}}, {0.7, TA}}
+for i = 0, 5 do
+	table.insert(F.Transform, {0.9 + i * 0.16, i % 2 == 0 and TB or TA})
+end
+table.insert(F.Transform, {2.05, TC})
+table.insert(F.Transform, {2.9, TC})
+
+local BCH = {Root = V(0, -38, 0), Waist = V(0, -15, 0), RS = V(-25, 0, -10), LS = V(-25, 0, 15), RE = V(105, 0, 0), LE = V(105, 0, 0), RH = V(10, 0, 14), LH = V(10, 0, -14), RK = V(-20, 0, 0), LK = V(-20, 0, 0)}
+local BFI = {Root = V(-10, 10, 0), Waist = V(-12, 0, 0), Neck = V(10, 0, 0), RS = V(92, 0, -4), LS = V(92, 0, 4), RE = V(0, 0, 0), LE = V(0, 0, 0), RH = V(30, 0, 12), LH = V(-30, 0, -12), RK = V(-30, 0, 0), LK = V(-10, 0, 0)}
+F.Blast = {{0, {}}, {0.6, BCH}, {1.5, BCH}, {1.65, BFI}, {3.4, BFI}}
+
+local PR1 = {Root = V(0, 40, 0), Waist = V(0, 25, 0), RS = V(-55, 0, 0), RE = V(110, 0, 0), LS = V(70, 0, -25), LE = V(95, 0, 0), RH = V(25, 0, 10), LH = V(-15, 0, -10), RK = V(-25, 0, 0)}
+local PR2 = {Root = V(-8, -35, 0), Waist = V(0, -30, 0), RS = V(92, 0, -6), RE = V(0, 0, 0), LS = V(-35, 0, -20), LE = V(100, 0, 0), RH = V(-15, 0, 10), LH = V(35, 0, -10), RK = V(-10, 0, 0), LK = V(-30, 0, 0)}
+F.PunchR = {{0, {}}, {0.07, PR1}, {0.17, PR2}, {0.4, PR2}}
+F.PunchL = mirror(F.PunchR)
+local K1 = {Root = V(10, 0, 0), RH = V(-30, 0, 6), RK = V(-70, 0, 0), RS = V(-40, 0, 45), LS = V(60, 0, -45)}
+local K2 = {Root = V(25, 0, 0), Waist = V(10, 0, 0), RH = V(105, 0, 8), RK = V(-6, 0, 0), LH = V(-12, 0, -6), RS = V(-50, 0, 55), LS = V(60, 0, -55)}
+F.Kick = {{0, {}}, {0.1, K1}, {0.2, K2}, {0.45, K2}}
+local U1 = {Root = V(-12, 0, 0), Waist = V(-10, 0, 0), RS = V(15, 0, 5), RE = V(110, 0, 0), RH = V(14, 0, 10), RK = V(-40, 0, 0), LH = V(-10, 0, -10), LS = V(30, 0, -30), LE = V(90, 0, 0)}
+local U2 = {Root = V(10, 0, 0), Waist = V(10, 0, 0), Neck = V(10, 0, 0), RS = V(165, 0, -5), RE = V(0, 0, 0), RH = V(-12, 0, 6), RK = V(-6, 0, 0), LH = V(20, 0, -8), LS = V(-30, 0, -30), LE = V(90, 0, 0)}
+F.Uppercut = {{0, {}}, {0.1, U1}, {0.25, U2}, {0.6, U2}}
+
+local MU = {Root = V(-6, 0, 0), RS = V(172, 0, 6), LS = V(172, 0, -6), RH = V(50, 0, 6), LH = V(-10, 0, -6), RK = V(-40, 0, 0), LK = V(-70, 0, 0)}
+local MD = {Root = V(-35, 0, 0), Waist = V(-20, 0, 0), Neck = V(30, 0, 0), RS = V(20, 0, 15), LS = V(20, 0, -15), RE = V(40, 0, 0), LE = V(40, 0, 0), RH = V(40, 0, 8), LH = V(40, 0, -8), RK = V(-60, 0, 0), LK = V(-60, 0, 0)}
+local ML = {Root = V(-30, 0, 0), Waist = V(-20, 0, 0), Neck = V(40, 0, 0), RS = V(70, 0, 18), LS = V(70, 0, -18), RE = V(0, 0, 0), LE = V(0, 0, 0), RH = V(60, 0, 15), LH = V(60, 0, -15), RK = V(-110, 0, 0), LK = V(-110, 0, 0)}
+F.MeteorUp = {{0, {}}, {0.25, MU}, {2, MU}}
+F.MeteorDown = {{0, {}}, {0.12, MD}, {2, MD}}
+F.MeteorLand = {{0, {}}, {0.1, ML}, {1.0, ML}}
+
+local C1 = {Root = V(4, 0, 0), RS = V(65, 0, -38), LS = V(65, 0, 38), RE = V(105, 0, 0), LE = V(105, 0, 0), RH = V(8, 0, 12), LH = V(8, 0, -12), Neck = V(-10, 0, 0)}
+local C2 = {Root = V(-5, 0, 0), RS = V(30, 0, 100), LS = V(30, 0, -100), RE = V(10, 0, 0), LE = V(10, 0, 0), RH = V(8, 0, 16), LH = V(8, 0, -16)}
+F.ClonesCall = {{0, {}}, {0.25, C1}, {0.7, C1}, {0.95, C2}, {1.6, C2}}
+
+local DA = {Root = V(-55, 0, 0), Neck = V(40, 0, 0), RS = V(-90, 0, 5), LS = V(-90, 0, -5), RH = V(55, 0, 2), LH = V(-40, 0, -2), RK = V(-10, 0, 0), LK = V(-70, 0, 0)}
+F.Dash = {{0, {}}, {0.08, DA}, {0.3, DA}}
+F.Flip = {{0, {}}, {0.45, {Root = V(-360, 0, 0), RS = V(120, 0, 30), LS = V(120, 0, -30), RH = V(70, 0, 0), LH = V(70, 0, 0), RK = V(-90, 0, 0), LK = V(-90, 0, 0)}}, {0.5, {Root = V(-360, 0, 0)}}}
+
+------------------------------------------------------------------ Nen aura (toggle)
+function S.Nen(c)
+	local rig, r = c.rig, c.root
+	if auras[rig] then
+		auras[rig].Destroy()
+		auras[rig] = nil
+		Anim.Play(rig, F.Release, {fade = 0.1})
+		VFX.Sound("Zap", r, 0.7, 0.6)
+		VFX.Burst(r.Position, COL.nen, 20, 30, 1.5)
+		return
+	end
+	VFX.Sound("Charge", r, 1, 1)
+	Anim.Play(rig, F.Nen, {fade = 0.12})
+	local g = VFX.Ground(rig)
+	for i = 1, 3 do
+		task.delay(i * 0.18, function() VFX.Ring(g, COL.nen, 2, 16 + i * 8, 0.7 + i * 0.1) end)
+	end
+	VFX.Burst(g + V(0, 1, 0), COL.nen, 40, 50, 2)
+	VFX.Cracks(g, 10, COL.nen, 1.2)
+	shake(rig, 0.5, 0.8)
+	if me(rig) then flash(COL.nen, 0.5) end
+	for i = 1, 4 do
+		VFX.Bolt(r.Position + V(math.random(-4, 4), 6, math.random(-4, 4)), r.Position + V(0, -1, 0), COL.nen, 0.2, 6)
+	end
+	task.wait(0.5)
+	auras[rig] = VFX.Aura(rig, COL.nen, COL.white)
+end
+
+------------------------------------------------------------------ Transformation (cutscene)
+function S.Transform(c)
+	local rig, r = c.rig, c.root
+	local m = me(rig)
+	if rig:GetAttribute("Transformed") then
+		rig:SetAttribute("Transformed", false)
+		if auras[rig] then auras[rig].Destroy() auras[rig] = nil end
+		VFX.Sound("Zap", r, 1, 0.6)
+		VFX.Burst(r.Position, COL.gold, 30, 40, 2)
+		VFX.Ring(VFX.Ground(rig), COL.gold, 14, 2, 0.5)
+		return
+	end
+	rig:SetAttribute("Locked", true)
+	if auras[rig] then auras[rig].Destroy() auras[rig] = nil end
+	local g = VFX.Ground(rig)
+	local cf0 = r.CFrame
+	VFX.Sound("Charge", r, 1.2, 0.75)
+	Anim.Play(rig, F.Transform, {fade = 0.15})
+	if m then
+		task.spawn(function()
+			local function at(x, y, z) return (cf0 * CFrame.new(x, y, z)).Position end
+			local look = cf0.Position + V(0, 1.5, 0)
+			camBegin()
+			cam.CFrame = CFrame.lookAt(at(0, 0, -16), look)
+			cam.FieldOfView = 60
+			camMove(CFrame.lookAt(at(0, 0.5, -9), look), 0.7, 55)
+			camMove(CFrame.lookAt(at(1.2, 2, -4.5), look + V(0, 0.8, 0)), 1.3, 35)
+			camMove(CFrame.lookAt(at(0, 9, -24), look), 0.35, 95, Enum.EasingStyle.Quad)
+			camMove(CFrame.lookAt(at(14, 5, -14), look), 0.9, 75)
+			camEnd()
+		end)
+	end
+	for i = 1, 5 do
+		task.wait(0.35)
+		VFX.Ring(g, COL.gold, 2, 10 + i * 3, 0.6)
+		VFX.Burst(g + V(0, 1, 0), COL.gold, 12 + i * 4, 30, 1.8)
+		VFX.Bolt(cf0.Position + V(math.random(-5, 5), 7, math.random(-5, 5)), cf0.Position + V(math.random(-2, 2), -1, math.random(-2, 2)), COL.gold, 0.3, 6)
+		VFX.Cracks(g, 4 + i * 2.5, COL.gold, 1)
+		shake(rig, 0.1 * i + 0.2, 0.3)
+	end
+	task.wait(0.25)
+	if m then flash(COL.white, 0.9) end
+	VFX.Sound("Boom", r, 1.5, 0.8)
+	VFX.Sound("Shatter", r, 1, 0.7)
+	VFX.Sound("Victory", r, 0.8, 1)
+	VFX.Pillar(g, COL.gold, 90, 9, 1.1)
+	VFX.Sphere(cf0.Position, COL.white, 4, 40, 0.5, 0.1)
+	for i = 1, 4 do
+		task.delay(i * 0.12, function() VFX.Ring(g, COL.gold, 2, 20 + i * 14, 0.9 + i * 0.1, 0.6) end)
+	end
+	VFX.Cracks(g, 28, COL.gold, 2)
+	VFX.Rocks(g, 20, 45)
+	VFX.Burst(cf0.Position, COL.gold, 90, 70, 3)
+	shake(rig, 1.8, 0.9)
+	rig:SetAttribute("Transformed", true)
+	auras[rig] = VFX.Aura(rig, COL.gold, COL.white)
+	task.wait(1.0)
+	rig:SetAttribute("Locked", false)
+end
+
+------------------------------------------------------------------ Nen Cannon (beam)
+function S.Blast(c)
+	local rig, r = c.rig, c.root
+	local m = me(rig)
+	Anim.Play(rig, F.Blast, {fade = 0.12})
+	VFX.Sound("Charge", r, 1, 0.9)
+	local g = VFX.Ground(rig)
+	VFX.Ring(g, COL.nen, 26, 3, 1.3, 0.3)
+	task.delay(0.5, function() VFX.Ring(g, COL.nen, 26, 3, 1.1, 0.3) end)
+	local orb = VFX.Orb(COL.nen, 0.6)
+	local t0 = os.clock()
+	while os.clock() - t0 < 1.6 and r.Parent do
+		local a = (os.clock() - t0) / 1.6
+		orb.Size = V(1, 1, 1) * (0.6 + a * 5)
+		orb.CFrame = r.CFrame * CFrame.new(0, 0.3, -2.6)
+		if math.random() < 0.3 then
+			VFX.Bolt(orb.Position + V(math.random(-9, 9), math.random(-3, 7), math.random(-9, 9)), orb.Position, COL.nen, 0.15, 4)
+		end
+		RunService.RenderStepped:Wait()
+	end
+	local origin = (r.CFrame * CFrame.new(0, 0.3, -3)).Position
+	local dir, len
+	if c.target then
+		local to = (c.tpos + V(0, 1, 0)) - origin
+		len = to.Magnitude
+		dir = to.Unit
+	else
+		dir = r.CFrame.LookVector
+		len = 80
+	end
+	orb:Destroy()
+	local mid = origin + dir * (len / 2)
+	local cf = CFrame.lookAt(mid, mid + dir) * CFrame.Angles(0, math.rad(90), 0)
+	local beam = VFX.mk(V(len, 8, 8), cf, COL.nen, Enum.PartType.Cylinder, 0.15)
+	local core = VFX.mk(V(len, 4, 4), cf, COL.white, Enum.PartType.Cylinder, 0)
+	VFX.tw(beam, 1.5, {Size = V(len, 1, 1), Transparency = 1})
+	VFX.tw(core, 1.5, {Size = V(len, 0.5, 0.5), Transparency = 1})
+	Debris:AddItem(beam, 1.7)
+	Debris:AddItem(core, 1.7)
+	VFX.Sound("Boom", r, 1.4, 0.7)
+	VFX.Sphere(origin, COL.white, 6, 26, 0.4)
+	if m then
+		fov(92, 0.15)
+		task.delay(1.3, function() fov(70, 0.4) end)
+	end
+	local tip = origin + dir * len
+	local tg = VFX.GroundAt(tip)
+	VFX.Sphere(tip, COL.nen, 6, 38, 0.6, 0.1)
+	for i = 1, 3 do
+		task.delay(i * 0.1, function() VFX.Ring(tg, COL.nen, 2, 20 + i * 10, 0.8) end)
+	end
+	VFX.Cracks(tg, 20, COL.nen, 1.5)
+	VFX.Rocks(tg, 12, 38)
+	VFX.Sound("Boom", r, 1.2, 0.9)
+	for i = 1, 6 do
+		shake(rig, 0.7, 0.25)
+		VFX.Burst(tip, COL.nen, 10, 50, 2)
+		task.wait(0.25)
+	end
+end
+
+------------------------------------------------------------------ Phantom Strikes
+function S.Phantom(c)
+	local rig, r = c.rig, c.root
+	local m = me(rig)
+	local tp = c.tpos
+	local hits = {F.PunchR, F.PunchL, F.Kick, F.PunchR, F.Uppercut}
+	for i, fr in hits do
+		VFX.Afterimage(rig, COL.purple, 0.5)
+		VFX.Burst(r.Position, COL.purple, 12, 30, 1.5)
+		VFX.Sound("Whoosh", r, 1, 1.1)
+		local ang = (i / 5) * math.pi * 2 + math.random()
+		local np = V(tp.X + math.cos(ang) * 5, tp.Y, tp.Z + math.sin(ang) * 5)
+		if m then
+			r.CFrame = CFrame.lookAt(np, V(tp.X, tp.Y, tp.Z))
+			r.AssemblyLinearVelocity = V(0, 0, 0)
+		end
+		Anim.Play(rig, fr, {fade = 0.05})
+		task.wait(0.12)
+		VFX.Burst(tp + V(0, 1, 0), COL.white, 14, 40, 2.5)
+		VFX.Sphere(tp + V(0, 1, 0), COL.white, 2, 9, 0.25)
+		VFX.Sound("Hit", r, 1.2, 0.9 + i * 0.05)
+		shake(rig, 0.4, 0.2)
+		task.wait(0.38)
+	end
+	local g = VFX.GroundAt(tp)
+	VFX.Ring(g, COL.purple, 2, 36, 0.8)
+	VFX.Cracks(g, 14, COL.purple, 1.2)
+	VFX.Burst(tp + V(0, 2, 0), COL.purple, 60, 60, 3)
+	VFX.Sound("Boom", r, 1, 1.1)
+	shake(rig, 1.2, 0.5)
+end
+
+------------------------------------------------------------------ Meteor Slam
+function S.Meteor(c)
+	local rig, r = c.rig, c.root
+	local m = me(rig)
+	local hum = rig:FindFirstChildOfClass("Humanoid")
+	Anim.Play(rig, F.MeteorUp, {fade = 0.1, hold = true})
+	VFX.Sound("Whoosh", r, 1, 0.8)
+	local g0 = VFX.Ground(rig)
+	VFX.Burst(g0, COL.red, 25, 40, 2)
+	VFX.Ring(g0, COL.red, 2, 16, 0.5)
+	local fire = VFX.Aura(rig, COL.red, COL.gold)
+	if m then r.AssemblyLinearVelocity = V(0, 95, 0) end
+	task.wait(0.75)
+	Anim.Play(rig, F.MeteorDown, {fade = 0.08, hold = true})
+	if m and hum then
+		local t0 = os.clock()
+		repeat
+			r.AssemblyLinearVelocity = V(0, -170, 0)
+			task.wait()
+		until hum.FloorMaterial ~= Enum.Material.Air or os.clock() - t0 > 1.5
+	else
+		task.wait(0.35)
+	end
+	local g = VFX.Ground(rig)
+	fire.Destroy()
+	Anim.Play(rig, F.MeteorLand, {fade = 0.05})
+	VFX.Sound("Boom", r, 1.5, 0.7)
+	VFX.Sound("Stomp", r, 1.5, 0.6)
+	VFX.Sphere(g + V(0, 2, 0), COL.red, 4, 46, 0.5, 0.3)
+	for i = 1, 3 do
+		task.delay(i * 0.1, function() VFX.Ring(g, COL.red, 2, 24 + i * 14, 0.8, 0.6) end)
+	end
+	VFX.Cracks(g, 28, COL.red, 2.2)
+	VFX.Rocks(g, 22, 55)
+	VFX.Burst(g + V(0, 2, 0), COL.gold, 70, 70, 3)
+	VFX.Pillar(g, COL.red, 40, 5, 0.6)
+	shake(rig, 2, 1)
+	if m then flash(COL.red, 0.5) end
+	task.wait(1.0)
+	Anim.Stop(rig)
+end
+
+------------------------------------------------------------------ Shadow Clones (real clones + cutscene)
+local function makeClone(rig)
+	local was = rig.Archivable
+	rig.Archivable = true
+	local cl = rig:Clone()
+	rig.Archivable = was
+	if not cl then return nil end
+	for _, d in cl:GetDescendants() do
+		if d:IsA("LuaSourceContainer") or d:IsA("Sound") or d:IsA("ParticleEmitter") or d:IsA("PointLight") or d:IsA("Highlight") or d:IsA("BillboardGui") then
+			d:Destroy()
+		end
+	end
+	cl.Name = "ShadowClone"
+	local h = cl:FindFirstChildOfClass("Humanoid")
+	if h then
+		h.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None
+		h.HealthDisplayType = Enum.HumanoidHealthDisplayType.AlwaysOff
+	end
+	for _, d in cl:GetDescendants() do
+		if d:IsA("BasePart") then
+			d.CanCollide = false
+			d.CanTouch = false
+			d.CanQuery = false
+			d.Anchored = (d.Name == "HumanoidRootPart")
+		end
+	end
+	local hl = Instance.new("Highlight")
+	hl.FillColor = COL.purple
+	hl.OutlineColor = COL.white
+	hl.FillTransparency = 0.6
+	hl.OutlineTransparency = 0.2
+	hl.Parent = cl
+	cl.Parent = VFX.Folder
+	return cl
+end
+
+function S.Clones(c)
+	local rig, r = c.rig, c.root
+	local m = me(rig)
+	local tp = c.tpos
+	local cf0 = r.CFrame
+	Anim.Play(rig, F.ClonesCall, {fade = 0.1})
+	VFX.Sound("Charge", r, 1, 1.3)
+	local g = VFX.Ground(rig)
+	VFX.Ring(g, COL.purple, 2, 20, 0.6)
+	VFX.Burst(g + V(0, 2, 0), COL.purple, 30, 40, 2)
+	if m then
+		task.spawn(function()
+			local mid = (cf0.Position + tp) / 2
+			camBegin()
+			cam.CFrame = cam.CFrame
+			camMove(CFrame.lookAt((cf0 * CFrame.new(0, 12, 22)).Position, mid), 1.0, 75)
+			camMove(CFrame.lookAt((cf0 * CFrame.new(28, 10, -10)).Position, mid), 1.6, 80)
+			camMove(CFrame.lookAt((cf0 * CFrame.new(-6, 5, 12)).Position, mid), 0.8, 70)
+			camEnd()
+		end)
+	end
+	task.wait(0.7)
+	for i = 1, 4 do
+		local ang = (i / 4) * math.pi * 2
+		local pos = cf0.Position + V(math.cos(ang) * 7, 0, math.sin(ang) * 7)
+		local cl = makeClone(rig)
+		if cl then
+			local rr = cl:FindFirstChild("HumanoidRootPart")
+			if rr then
+				cl:PivotTo(CFrame.lookAt(pos, V(tp.X, pos.Y, tp.Z)))
+				Anim.Attach(cl)
+				VFX.Burst(pos, COL.smoke, 25, 25, 3)
+				VFX.Sound("Zap", rr, 0.6, 1.4)
+				task.spawn(function()
+					task.wait(0.25 * i)
+					local dest = V(tp.X + math.cos(ang + 1) * 4.5, pos.Y, tp.Z + math.sin(ang + 1) * 4.5)
+					VFX.Afterimage(cl, COL.purple, 0.4)
+					VFX.Sound("Whoosh", rr, 1, 1.2)
+					TweenService:Create(rr, TweenInfo.new(0.25, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {CFrame = CFrame.lookAt(dest, V(tp.X, pos.Y, tp.Z))}):Play()
+					Anim.Play(cl, i % 2 == 0 and F.PunchL or F.PunchR, {fade = 0.05})
+					task.wait(0.35)
+					VFX.Burst(tp + V(0, 1, 0), COL.white, 14, 40, 2.5)
+					VFX.Sound("Hit", rr, 1.1, 0.9 + i * 0.07)
+					shake(rig, 0.4, 0.2)
+					task.wait(0.6)
+					VFX.Burst(rr.Position, COL.smoke, 30, 30, 3.5)
+					cl:Destroy()
+				end)
+			end
+		end
+	end
+	task.wait(2.1)
+	Anim.Play(rig, F.Uppercut, {fade = 0.06})
+	local tg = VFX.GroundAt(tp)
+	VFX.Ring(tg, COL.purple, 2, 34, 0.8)
+	VFX.Cracks(tg, 14, COL.purple, 1.4)
+	VFX.Burst(tp + V(0, 2, 0), COL.purple, 70, 60, 3)
+	VFX.Sound("Boom", r, 1.2, 1)
+	shake(rig, 1.4, 0.5)
+end
+
+------------------------------------------------------------------ Dash
+function S.Dash(c)
+	local rig, r = c.rig, c.root
+	local m = me(rig)
+	local hum = rig:FindFirstChildOfClass("Humanoid")
+	Anim.Play(rig, F.Dash, {fade = 0.06})
+	VFX.Sound("Whoosh", r, 1, 1.2)
+	VFX.Burst(r.Position - V(0, 2, 0), Color3.fromRGB(220, 220, 220), 12, 30, 2)
+	VFX.Ring(VFX.Ground(rig), COL.white, 2, 10, 0.35, 0.2)
+	local dir = hum and hum.MoveDirection or V(0, 0, 0)
+	if dir.Magnitude < 0.1 then dir = r.CFrame.LookVector end
+	dir = V(dir.X, 0, dir.Z).Unit
+	if m then
+		fov(88, 0.12)
+		task.delay(0.25, function() fov(70, 0.3) end)
+		local t0 = os.clock()
+		local last = 0
+		local conn
+		conn = RunService.Heartbeat:Connect(function()
+			local a = os.clock() - t0
+			if a > 0.24 or not r.Parent then
+				conn:Disconnect()
+				return
+			end
+			r.AssemblyLinearVelocity = V(dir.X * 115, 0, dir.Z * 115)
+			r.CFrame = CFrame.lookAt(r.Position, r.Position + dir)
+			if a - last > 0.05 then
+				last = a
+				VFX.Afterimage(rig, COL.nen, 0.35)
+			end
+		end)
+	else
+		VFX.Afterimage(rig, COL.nen, 0.4)
+	end
+end
+
+------------------------------------------------------------------ public API
+function Skills.Play(rig, name, target)
+	if typeof(rig) ~= "Instance" or not rig.Parent then return end
+	local fn = S[name]
+	if not fn then return end
+	local r = rig:FindFirstChild("HumanoidRootPart")
+	if not r then return end
+	Anim.Attach(rig)
+	local tpos
+	if typeof(target) == "Instance" and target.Parent then
+		local tr = target:FindFirstChild("HumanoidRootPart")
+		tpos = tr and tr.Position
+	else
+		target = nil
+	end
+	tpos = tpos or (r.Position + r.CFrame.LookVector * 30)
+	task.spawn(fn, {rig = rig, root = r, target = target, tpos = tpos})
+end
+
+function Skills.DoubleJump(rig)
+	local r = rig:FindFirstChild("HumanoidRootPart")
+	if not r then return end
+	Anim.Play(rig, F.Flip, {fade = 0.05})
+	local v = r.AssemblyLinearVelocity
+	r.AssemblyLinearVelocity = V(v.X, 58, v.Z)
+	VFX.Ring(r.Position - V(0, 2.5, 0), COL.white, 2, 12, 0.4, 0.2)
+	VFX.Burst(r.Position - V(0, 2.5, 0), COL.white, 10, 25, 1.5)
+	VFX.Sound("Jump", r, 1, 1.3)
+end
+
+return Skills
+]]></ProtectedString></Properties></Item></Item>
+<Item class="ServerScriptService" referent="RBX00009D"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX00009C"><Properties><string name="Name">SkillServer</string><ProtectedString name="Source"><![CDATA[--!nonstrict
+local Players = game:GetService("Players")
+local RS = game:GetService("ReplicatedStorage")
+local R = RS:WaitForChild("Remotes")
+local CAST, PLAY, SHOW, DMG = R.Cast, R.Play, R.Showcase, R.Dmg
+local V = Vector3.new
+
+-- cooldown + max range per skill (server decides, client only requests)
+local DEFS = {
+	Nen = {cd = 1.2}, Transform = {cd = 2}, Dash = {cd = 0.8},
+	Blast = {cd = 5, range = 100}, Phantom = {cd = 6, range = 80},
+	Meteor = {cd = 7}, Clones = {cd = 8, range = 80},
+}
+
+local dummies = workspace:WaitForChild("Dummies")
+local homes = {}
+for _, d in dummies:GetChildren() do
+	local h = d:FindFirstChildOfClass("Humanoid")
+	local r = d:FindFirstChild("HumanoidRootPart")
+	if h and r then
+		homes[d] = r.CFrame
+		pcall(function() r:SetNetworkOwner(nil) end)
+	end
+end
+
+local last, showLast = {}, 0
+
+local function nearest(pos, look, range)
+	local best, bd = nil, range
+	for d in homes do
+		local r = d:FindFirstChild("HumanoidRootPart")
+		local h = d:FindFirstChildOfClass("Humanoid")
+		if r and h and h.Health > 0 then
+			local off = r.Position - pos
+			local dist = off.Magnitude
+			if dist < bd and dist > 0.1 and off.Unit:Dot(look) > 0.2 then
+				best, bd = d, dist
+			end
+		end
+	end
+	return best
+end
+
+local function damage(d, amt, launch)
+	local h = d:FindFirstChildOfClass("Humanoid")
+	local r = d:FindFirstChild("HumanoidRootPart")
+	if not (h and r) then return end
+	h.Health = math.max(1, h.Health - amt)
+	DMG:FireAllClients(r.Position + V(0, 3, 0), amt)
+	if launch then r.AssemblyLinearVelocity = launch end
+end
+
+CAST.OnServerEvent:Connect(function(plr, name)
+	if typeof(name) ~= "string" then return end
+	local def = DEFS[name]
+	if not def then return end
+	local char = plr.Character
+	local root = char and char:FindFirstChild("HumanoidRootPart")
+	local hum = char and char:FindFirstChildOfClass("Humanoid")
+	if not (root and hum and hum.Health > 0) then return end
+	local key = plr.UserId .. name
+	local now = os.clock()
+	if last[key] and now - last[key] < def.cd then return end
+	last[key] = now
+
+	local look = root.CFrame.LookVector
+	local target = def.range and nearest(root.Position, look, def.range) or nil
+	PLAY:FireAllClients(char, name, target)
+
+	if name == "Blast" and target then
+		task.delay(1.7, function() damage(target, 90, look * 70 + V(0, 35, 0)) end)
+	elseif name == "Phantom" and target then
+		for i = 1, 5 do
+			task.delay(0.17 + 0.5 * (i - 1), function()
+				damage(target, 12, i == 5 and (V(0, 70, 0) + look * 25) or nil)
+			end)
+		end
+	elseif name == "Meteor" then
+		task.delay(1.35, function()
+			if not root.Parent then return end
+			for d in homes do
+				local r = d:FindFirstChild("HumanoidRootPart")
+				if r then
+					local off = V(r.Position.X - root.Position.X, 0, r.Position.Z - root.Position.Z)
+					if off.Magnitude < 28 then
+						local dirv = off.Magnitude > 0.1 and off.Unit or look
+						damage(d, 70, dirv * 60 + V(0, 50, 0))
+					end
+				end
+			end
+		end)
+	elseif name == "Clones" and target then
+		for i = 1, 4 do
+			task.delay(1.3 + 0.25 * i + 0.35, function() damage(target, 15) end)
+		end
+		task.delay(2.8, function() damage(target, 40, look * 40 + V(0, 60, 0)) end)
+	end
+end)
+
+-- every dummy performs its own skill (showcase)
+SHOW.OnServerEvent:Connect(function(plr)
+	if os.clock() - showLast < 10 then return end
+	showLast = os.clock()
+	local i = 0
+	for _, d in dummies:GetChildren() do
+		local sv = d:FindFirstChild("Skill")
+		if sv and sv:IsA("StringValue") and DEFS[sv.Value] then
+			i += 1
+			task.delay(0.4 * i, function() PLAY:FireAllClients(d, sv.Value, nil) end)
+		end
+	end
+end)
+
+-- dummies heal and return home when knocked away
+task.spawn(function()
+	while true do
+		task.wait(0.5)
+		for d, home in homes do
+			local h = d:FindFirstChildOfClass("Humanoid")
+			local r = d:FindFirstChild("HumanoidRootPart")
+			if h and r then
+				if h.Health < h.MaxHealth * 0.5 then h.Health = h.MaxHealth end
+				local far = (r.Position - home.Position).Magnitude > 5 or r.CFrame.UpVector.Y < 0.6
+				if far and r.AssemblyLinearVelocity.Magnitude < 4 then
+					d:PivotTo(home)
+					r.AssemblyLinearVelocity = V(0, 0, 0)
+				end
+			end
+		end
+	end
+end)
+
+Players.PlayerRemoving:Connect(function(p)
+	for k in last do
+		if string.sub(k, 1, #tostring(p.UserId)) == tostring(p.UserId) then last[k] = nil end
+	end
+end)
+]]></ProtectedString></Properties></Item></Item>
+<Item class="StarterGui" referent="RBX0000F4"><Properties><string name="Name">StarterGui</string></Properties><Item class="ScreenGui" referent="RBX0000F3"><Properties><string name="Name">SkillUI</string><bool name="ResetOnSpawn">false</bool><bool name="IgnoreGuiInset">true</bool><token name="ZIndexBehavior">1</token></Properties><Item class="TextLabel" referent="RBX0000F1"><Properties><string name="Name">Title</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0</Y></Vector2><UDim2 name="Position"><XS>0.5</XS><XO>0</XO><YS>0.012</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>0.62</XS><XO>0</XO><YS>0.045</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">NEN ARENA   |   1-6 Skills   Q Dash   SHIFT Hunter Run   F Showcase   SPACE x2 Double Jump</string><Color3 name="TextColor3"><R>0.85</R><G>0.92</G><B>1</B></Color3><bool name="TextScaled">true</bool><float name="TextStrokeTransparency">0.4</float></Properties></Item><Item class="Frame" referent="RBX0000CF"><Properties><string name="Name">Bar</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0.5</XS><XO>0</XO><YS>0.975</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>0.62</XS><XO>0</XO><YS>0.15</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><int name="BorderSizePixel">0</int></Properties><Item class="UIListLayout" referent="RBX00009E"><Properties><string name="Name">List</string><token name="FillDirection">0</token><token name="HorizontalAlignment">0</token><token name="VerticalAlignment">0</token><token name="SortOrder">2</token><UDim name="Padding"><S>0.012</S><O>0</O></UDim></Properties></Item><Item class="TextButton" referent="RBX0000A6"><Properties><string name="Name">Nen</string><UDim2 name="Size"><XS>0.15</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0.07</R><G>0.08</G><B>0.12</B></Color3><float name="BackgroundTransparency">0.1</float><int name="BorderSizePixel">0</int><string name="Text">NEN
+AURA</string><Color3 name="TextColor3"><R>1</R><G>1</G><B>1</B></Color3><bool name="TextScaled">true</bool><bool name="AutoButtonColor">false</bool><int name="ZIndex">2</int></Properties><Item class="UICorner" referent="RBX00009F"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX0000A0"><Properties><string name="Name">Stroke</string><Color3 name="Color"><R>0.35294117647058826</R><G>0.7843137254901961</G><B>1.0</B></Color3><float name="Thickness">2</float><float name="Transparency">0.1</float></Properties></Item><Item class="UIAspectRatioConstraint" referent="RBX0000A1"><Properties><string name="Name">Aspect</string><float name="AspectRatio">1</float></Properties></Item><Item class="UITextSizeConstraint" referent="RBX0000A2"><Properties><string name="Name">TS</string><int name="MaxTextSize">22</int><int name="MinTextSize">8</int></Properties></Item><Item class="TextLabel" referent="RBX0000A3"><Properties><string name="Name">Key</string><UDim2 name="Size"><XS>0.34</XS><XO>0</XO><YS>0.28</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0.04</XS><XO>0</XO><YS>0.03</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">1</string><Color3 name="TextColor3"><R>0.35294117647058826</R><G>0.7843137254901961</G><B>1.0</B></Color3><bool name="TextScaled">true</bool><int name="ZIndex">3</int></Properties></Item><Item class="Frame" referent="RBX0000A5"><Properties><string name="Name">CD</string><Vector2 name="AnchorPoint"><X>0</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0</R><G>0</G><B>0</B></Color3><float name="BackgroundTransparency">0.4</float><int name="BorderSizePixel">0</int><int name="ZIndex">4</int></Properties><Item class="UICorner" referent="RBX0000A4"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item></Item></Item><Item class="TextButton" referent="RBX0000AE"><Properties><string name="Name">Transform</string><UDim2 name="Size"><XS>0.15</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0.07</R><G>0.08</G><B>0.12</B></Color3><float name="BackgroundTransparency">0.1</float><int name="BorderSizePixel">0</int><string name="Text">TRANS
+FORM</string><Color3 name="TextColor3"><R>1</R><G>1</G><B>1</B></Color3><bool name="TextScaled">true</bool><bool name="AutoButtonColor">false</bool><int name="ZIndex">2</int></Properties><Item class="UICorner" referent="RBX0000A7"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX0000A8"><Properties><string name="Name">Stroke</string><Color3 name="Color"><R>1.0</R><G>0.8235294117647058</G><B>0.23529411764705882</B></Color3><float name="Thickness">2</float><float name="Transparency">0.1</float></Properties></Item><Item class="UIAspectRatioConstraint" referent="RBX0000A9"><Properties><string name="Name">Aspect</string><float name="AspectRatio">1</float></Properties></Item><Item class="UITextSizeConstraint" referent="RBX0000AA"><Properties><string name="Name">TS</string><int name="MaxTextSize">22</int><int name="MinTextSize">8</int></Properties></Item><Item class="TextLabel" referent="RBX0000AB"><Properties><string name="Name">Key</string><UDim2 name="Size"><XS>0.34</XS><XO>0</XO><YS>0.28</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0.04</XS><XO>0</XO><YS>0.03</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">2</string><Color3 name="TextColor3"><R>1.0</R><G>0.8235294117647058</G><B>0.23529411764705882</B></Color3><bool name="TextScaled">true</bool><int name="ZIndex">3</int></Properties></Item><Item class="Frame" referent="RBX0000AD"><Properties><string name="Name">CD</string><Vector2 name="AnchorPoint"><X>0</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0</R><G>0</G><B>0</B></Color3><float name="BackgroundTransparency">0.4</float><int name="BorderSizePixel">0</int><int name="ZIndex">4</int></Properties><Item class="UICorner" referent="RBX0000AC"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item></Item></Item><Item class="TextButton" referent="RBX0000B6"><Properties><string name="Name">Blast</string><UDim2 name="Size"><XS>0.15</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0.07</R><G>0.08</G><B>0.12</B></Color3><float name="BackgroundTransparency">0.1</float><int name="BorderSizePixel">0</int><string name="Text">NEN
+CANNON</string><Color3 name="TextColor3"><R>1</R><G>1</G><B>1</B></Color3><bool name="TextScaled">true</bool><bool name="AutoButtonColor">false</bool><int name="ZIndex">2</int></Properties><Item class="UICorner" referent="RBX0000AF"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX0000B0"><Properties><string name="Name">Stroke</string><Color3 name="Color"><R>0.23529411764705882</R><G>0.5490196078431373</G><B>1.0</B></Color3><float name="Thickness">2</float><float name="Transparency">0.1</float></Properties></Item><Item class="UIAspectRatioConstraint" referent="RBX0000B1"><Properties><string name="Name">Aspect</string><float name="AspectRatio">1</float></Properties></Item><Item class="UITextSizeConstraint" referent="RBX0000B2"><Properties><string name="Name">TS</string><int name="MaxTextSize">22</int><int name="MinTextSize">8</int></Properties></Item><Item class="TextLabel" referent="RBX0000B3"><Properties><string name="Name">Key</string><UDim2 name="Size"><XS>0.34</XS><XO>0</XO><YS>0.28</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0.04</XS><XO>0</XO><YS>0.03</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">3</string><Color3 name="TextColor3"><R>0.23529411764705882</R><G>0.5490196078431373</G><B>1.0</B></Color3><bool name="TextScaled">true</bool><int name="ZIndex">3</int></Properties></Item><Item class="Frame" referent="RBX0000B5"><Properties><string name="Name">CD</string><Vector2 name="AnchorPoint"><X>0</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0</R><G>0</G><B>0</B></Color3><float name="BackgroundTransparency">0.4</float><int name="BorderSizePixel">0</int><int name="ZIndex">4</int></Properties><Item class="UICorner" referent="RBX0000B4"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item></Item></Item><Item class="TextButton" referent="RBX0000BE"><Properties><string name="Name">Phantom</string><UDim2 name="Size"><XS>0.15</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0.07</R><G>0.08</G><B>0.12</B></Color3><float name="BackgroundTransparency">0.1</float><int name="BorderSizePixel">0</int><string name="Text">PHANTOM
+STRIKES</string><Color3 name="TextColor3"><R>1</R><G>1</G><B>1</B></Color3><bool name="TextScaled">true</bool><bool name="AutoButtonColor">false</bool><int name="ZIndex">2</int></Properties><Item class="UICorner" referent="RBX0000B7"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX0000B8"><Properties><string name="Name">Stroke</string><Color3 name="Color"><R>0.6666666666666666</R><G>0.35294117647058826</G><B>1.0</B></Color3><float name="Thickness">2</float><float name="Transparency">0.1</float></Properties></Item><Item class="UIAspectRatioConstraint" referent="RBX0000B9"><Properties><string name="Name">Aspect</string><float name="AspectRatio">1</float></Properties></Item><Item class="UITextSizeConstraint" referent="RBX0000BA"><Properties><string name="Name">TS</string><int name="MaxTextSize">22</int><int name="MinTextSize">8</int></Properties></Item><Item class="TextLabel" referent="RBX0000BB"><Properties><string name="Name">Key</string><UDim2 name="Size"><XS>0.34</XS><XO>0</XO><YS>0.28</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0.04</XS><XO>0</XO><YS>0.03</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">4</string><Color3 name="TextColor3"><R>0.6666666666666666</R><G>0.35294117647058826</G><B>1.0</B></Color3><bool name="TextScaled">true</bool><int name="ZIndex">3</int></Properties></Item><Item class="Frame" referent="RBX0000BD"><Properties><string name="Name">CD</string><Vector2 name="AnchorPoint"><X>0</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0</R><G>0</G><B>0</B></Color3><float name="BackgroundTransparency">0.4</float><int name="BorderSizePixel">0</int><int name="ZIndex">4</int></Properties><Item class="UICorner" referent="RBX0000BC"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item></Item></Item><Item class="TextButton" referent="RBX0000C6"><Properties><string name="Name">Meteor</string><UDim2 name="Size"><XS>0.15</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0.07</R><G>0.08</G><B>0.12</B></Color3><float name="BackgroundTransparency">0.1</float><int name="BorderSizePixel">0</int><string name="Text">METEOR
+SLAM</string><Color3 name="TextColor3"><R>1</R><G>1</G><B>1</B></Color3><bool name="TextScaled">true</bool><bool name="AutoButtonColor">false</bool><int name="ZIndex">2</int></Properties><Item class="UICorner" referent="RBX0000BF"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX0000C0"><Properties><string name="Name">Stroke</string><Color3 name="Color"><R>1.0</R><G>0.3137254901960784</G><B>0.19607843137254902</B></Color3><float name="Thickness">2</float><float name="Transparency">0.1</float></Properties></Item><Item class="UIAspectRatioConstraint" referent="RBX0000C1"><Properties><string name="Name">Aspect</string><float name="AspectRatio">1</float></Properties></Item><Item class="UITextSizeConstraint" referent="RBX0000C2"><Properties><string name="Name">TS</string><int name="MaxTextSize">22</int><int name="MinTextSize">8</int></Properties></Item><Item class="TextLabel" referent="RBX0000C3"><Properties><string name="Name">Key</string><UDim2 name="Size"><XS>0.34</XS><XO>0</XO><YS>0.28</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0.04</XS><XO>0</XO><YS>0.03</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">5</string><Color3 name="TextColor3"><R>1.0</R><G>0.3137254901960784</G><B>0.19607843137254902</B></Color3><bool name="TextScaled">true</bool><int name="ZIndex">3</int></Properties></Item><Item class="Frame" referent="RBX0000C5"><Properties><string name="Name">CD</string><Vector2 name="AnchorPoint"><X>0</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0</R><G>0</G><B>0</B></Color3><float name="BackgroundTransparency">0.4</float><int name="BorderSizePixel">0</int><int name="ZIndex">4</int></Properties><Item class="UICorner" referent="RBX0000C4"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item></Item></Item><Item class="TextButton" referent="RBX0000CE"><Properties><string name="Name">Clones</string><UDim2 name="Size"><XS>0.15</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0.07</R><G>0.08</G><B>0.12</B></Color3><float name="BackgroundTransparency">0.1</float><int name="BorderSizePixel">0</int><string name="Text">SHADOW
+CLONES</string><Color3 name="TextColor3"><R>1</R><G>1</G><B>1</B></Color3><bool name="TextScaled">true</bool><bool name="AutoButtonColor">false</bool><int name="ZIndex">2</int></Properties><Item class="UICorner" referent="RBX0000C7"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX0000C8"><Properties><string name="Name">Stroke</string><Color3 name="Color"><R>0.47058823529411764</R><G>1.0</G><B>0.7843137254901961</B></Color3><float name="Thickness">2</float><float name="Transparency">0.1</float></Properties></Item><Item class="UIAspectRatioConstraint" referent="RBX0000C9"><Properties><string name="Name">Aspect</string><float name="AspectRatio">1</float></Properties></Item><Item class="UITextSizeConstraint" referent="RBX0000CA"><Properties><string name="Name">TS</string><int name="MaxTextSize">22</int><int name="MinTextSize">8</int></Properties></Item><Item class="TextLabel" referent="RBX0000CB"><Properties><string name="Name">Key</string><UDim2 name="Size"><XS>0.34</XS><XO>0</XO><YS>0.28</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0.04</XS><XO>0</XO><YS>0.03</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">6</string><Color3 name="TextColor3"><R>0.47058823529411764</R><G>1.0</G><B>0.7843137254901961</B></Color3><bool name="TextScaled">true</bool><int name="ZIndex">3</int></Properties></Item><Item class="Frame" referent="RBX0000CD"><Properties><string name="Name">CD</string><Vector2 name="AnchorPoint"><X>0</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0</R><G>0</G><B>0</B></Color3><float name="BackgroundTransparency">0.4</float><int name="BorderSizePixel">0</int><int name="ZIndex">4</int></Properties><Item class="UICorner" referent="RBX0000CC"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item></Item></Item></Item><Item class="Frame" referent="RBX0000F0"><Properties><string name="Name">Side</string><Vector2 name="AnchorPoint"><X>1</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0.985</XS><XO>0</XO><YS>0.975</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>0.085</XS><XO>0</XO><YS>0.62</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><int name="BorderSizePixel">0</int></Properties><Item class="UIListLayout" referent="RBX0000D0"><Properties><string name="Name">List</string><token name="FillDirection">1</token><token name="HorizontalAlignment">0</token><token name="VerticalAlignment">2</token><token name="SortOrder">2</token><UDim name="Padding"><S>0.03</S><O>0</O></UDim></Properties></Item><Item class="TextButton" referent="RBX0000D8"><Properties><string name="Name">Dash</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0.23</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0.07</R><G>0.08</G><B>0.12</B></Color3><float name="BackgroundTransparency">0.1</float><int name="BorderSizePixel">0</int><string name="Text">DASH</string><Color3 name="TextColor3"><R>1</R><G>1</G><B>1</B></Color3><bool name="TextScaled">true</bool><bool name="AutoButtonColor">false</bool><int name="ZIndex">2</int></Properties><Item class="UICorner" referent="RBX0000D1"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX0000D2"><Properties><string name="Name">Stroke</string><Color3 name="Color"><R>0.9215686274509803</R><G>0.9215686274509803</G><B>1.0</B></Color3><float name="Thickness">2</float><float name="Transparency">0.1</float></Properties></Item><Item class="UIAspectRatioConstraint" referent="RBX0000D3"><Properties><string name="Name">Aspect</string><float name="AspectRatio">1</float></Properties></Item><Item class="UITextSizeConstraint" referent="RBX0000D4"><Properties><string name="Name">TS</string><int name="MaxTextSize">22</int><int name="MinTextSize">8</int></Properties></Item><Item class="TextLabel" referent="RBX0000D5"><Properties><string name="Name">Key</string><UDim2 name="Size"><XS>0.34</XS><XO>0</XO><YS>0.28</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0.04</XS><XO>0</XO><YS>0.03</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">Q</string><Color3 name="TextColor3"><R>0.9215686274509803</R><G>0.9215686274509803</G><B>1.0</B></Color3><bool name="TextScaled">true</bool><int name="ZIndex">3</int></Properties></Item><Item class="Frame" referent="RBX0000D7"><Properties><string name="Name">CD</string><Vector2 name="AnchorPoint"><X>0</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0</R><G>0</G><B>0</B></Color3><float name="BackgroundTransparency">0.4</float><int name="BorderSizePixel">0</int><int name="ZIndex">4</int></Properties><Item class="UICorner" referent="RBX0000D6"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item></Item></Item><Item class="TextButton" referent="RBX0000E0"><Properties><string name="Name">Run</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0.23</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0.07</R><G>0.08</G><B>0.12</B></Color3><float name="BackgroundTransparency">0.1</float><int name="BorderSizePixel">0</int><string name="Text">HUNTER
+RUN</string><Color3 name="TextColor3"><R>1</R><G>1</G><B>1</B></Color3><bool name="TextScaled">true</bool><bool name="AutoButtonColor">false</bool><int name="ZIndex">2</int></Properties><Item class="UICorner" referent="RBX0000D9"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX0000DA"><Properties><string name="Name">Stroke</string><Color3 name="Color"><R>0.35294117647058826</R><G>0.9019607843137255</G><B>0.47058823529411764</B></Color3><float name="Thickness">2</float><float name="Transparency">0.1</float></Properties></Item><Item class="UIAspectRatioConstraint" referent="RBX0000DB"><Properties><string name="Name">Aspect</string><float name="AspectRatio">1</float></Properties></Item><Item class="UITextSizeConstraint" referent="RBX0000DC"><Properties><string name="Name">TS</string><int name="MaxTextSize">22</int><int name="MinTextSize">8</int></Properties></Item><Item class="TextLabel" referent="RBX0000DD"><Properties><string name="Name">Key</string><UDim2 name="Size"><XS>0.34</XS><XO>0</XO><YS>0.28</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0.04</XS><XO>0</XO><YS>0.03</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">SHIFT</string><Color3 name="TextColor3"><R>0.35294117647058826</R><G>0.9019607843137255</G><B>0.47058823529411764</B></Color3><bool name="TextScaled">true</bool><int name="ZIndex">3</int></Properties></Item><Item class="Frame" referent="RBX0000DF"><Properties><string name="Name">CD</string><Vector2 name="AnchorPoint"><X>0</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0</R><G>0</G><B>0</B></Color3><float name="BackgroundTransparency">0.4</float><int name="BorderSizePixel">0</int><int name="ZIndex">4</int></Properties><Item class="UICorner" referent="RBX0000DE"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item></Item></Item><Item class="TextButton" referent="RBX0000E7"><Properties><string name="Name">Jump</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0.23</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0.07</R><G>0.08</G><B>0.12</B></Color3><float name="BackgroundTransparency">0.1</float><int name="BorderSizePixel">0</int><string name="Text">JUMP</string><Color3 name="TextColor3"><R>1</R><G>1</G><B>1</B></Color3><bool name="TextScaled">true</bool><bool name="AutoButtonColor">false</bool><int name="ZIndex">2</int></Properties><Item class="UICorner" referent="RBX0000E1"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX0000E2"><Properties><string name="Name">Stroke</string><Color3 name="Color"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="Thickness">2</float><float name="Transparency">0.1</float></Properties></Item><Item class="UIAspectRatioConstraint" referent="RBX0000E3"><Properties><string name="Name">Aspect</string><float name="AspectRatio">1</float></Properties></Item><Item class="UITextSizeConstraint" referent="RBX0000E4"><Properties><string name="Name">TS</string><int name="MaxTextSize">22</int><int name="MinTextSize">8</int></Properties></Item><Item class="Frame" referent="RBX0000E6"><Properties><string name="Name">CD</string><Vector2 name="AnchorPoint"><X>0</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0</R><G>0</G><B>0</B></Color3><float name="BackgroundTransparency">0.4</float><int name="BorderSizePixel">0</int><int name="ZIndex">4</int></Properties><Item class="UICorner" referent="RBX0000E5"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item></Item></Item><Item class="TextButton" referent="RBX0000EF"><Properties><string name="Name">Showcase</string><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0.23</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0.07</R><G>0.08</G><B>0.12</B></Color3><float name="BackgroundTransparency">0.1</float><int name="BorderSizePixel">0</int><string name="Text">SHOW
+CASE</string><Color3 name="TextColor3"><R>1</R><G>1</G><B>1</B></Color3><bool name="TextScaled">true</bool><bool name="AutoButtonColor">false</bool><int name="ZIndex">2</int></Properties><Item class="UICorner" referent="RBX0000E8"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX0000E9"><Properties><string name="Name">Stroke</string><Color3 name="Color"><R>1.0</R><G>0.5882352941176471</G><B>0.23529411764705882</B></Color3><float name="Thickness">2</float><float name="Transparency">0.1</float></Properties></Item><Item class="UIAspectRatioConstraint" referent="RBX0000EA"><Properties><string name="Name">Aspect</string><float name="AspectRatio">1</float></Properties></Item><Item class="UITextSizeConstraint" referent="RBX0000EB"><Properties><string name="Name">TS</string><int name="MaxTextSize">22</int><int name="MinTextSize">8</int></Properties></Item><Item class="TextLabel" referent="RBX0000EC"><Properties><string name="Name">Key</string><UDim2 name="Size"><XS>0.34</XS><XO>0</XO><YS>0.28</YS><YO>0</YO></UDim2><UDim2 name="Position"><XS>0.04</XS><XO>0</XO><YS>0.03</YS><YO>0</YO></UDim2><float name="BackgroundTransparency">1</float><string name="Text">F</string><Color3 name="TextColor3"><R>1.0</R><G>0.5882352941176471</G><B>0.23529411764705882</B></Color3><bool name="TextScaled">true</bool><int name="ZIndex">3</int></Properties></Item><Item class="Frame" referent="RBX0000EE"><Properties><string name="Name">CD</string><Vector2 name="AnchorPoint"><X>0</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>0</XO><YS>1</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0</YS><YO>0</YO></UDim2><Color3 name="BackgroundColor3"><R>0</R><G>0</G><B>0</B></Color3><float name="BackgroundTransparency">0.4</float><int name="BorderSizePixel">0</int><int name="ZIndex">4</int></Properties><Item class="UICorner" referent="RBX0000ED"><Properties><string name="Name">Corner</string><UDim name="CornerRadius"><S>0.2</S><O>0</O></UDim></Properties></Item></Item></Item></Item><Item class="LocalScript" referent="RBX0000F2"><Properties><string name="Name">UIController</string><ProtectedString name="Source"><![CDATA[--!nonstrict
+local RS = game:GetService("ReplicatedStorage")
+local UIS = game:GetService("UserInputService")
+local TweenService = game:GetService("TweenService")
+local Players = game:GetService("Players")
+local lp = Players.LocalPlayer
+local gui = script.Parent
+local R = RS:WaitForChild("Remotes")
+
+local CD = {Nen = 1.2, Transform = 2, Blast = 5, Phantom = 6, Meteor = 7, Clones = 8, Dash = 0.8}
+local KEYS = {
+	[Enum.KeyCode.One] = "Nen", [Enum.KeyCode.Two] = "Transform", [Enum.KeyCode.Three] = "Blast",
+	[Enum.KeyCode.Four] = "Phantom", [Enum.KeyCode.Five] = "Meteor", [Enum.KeyCode.Six] = "Clones",
+	[Enum.KeyCode.Q] = "Dash",
+}
+local lastUse = {}
+
+for _, d in gui:GetDescendants() do
+	if d:IsA("TextButton") or d:IsA("TextLabel") then d.Font = Enum.Font.GothamBold end
+end
+
+local function find(name) return gui:FindFirstChild(name, true) end
+
+local function pop(btn)
+	local sc = btn:FindFirstChildOfClass("UIScale")
+	if not sc then
+		sc = Instance.new("UIScale")
+		sc.Parent = btn
+	end
+	sc.Scale = 0.88
+	TweenService:Create(sc, TweenInfo.new(0.25, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {Scale = 1}):Play()
+end
+
+local function cooldown(name, cd)
+	local b = find(name)
+	local ov = b and b:FindFirstChild("CD")
+	if not ov then return end
+	ov.Size = UDim2.fromScale(1, 1)
+	TweenService:Create(ov, TweenInfo.new(cd, Enum.EasingStyle.Linear), {Size = UDim2.fromScale(1, 0)}):Play()
+end
+
+local function cast(name)
+	local cd = CD[name]
+	if not cd then return end
+	if lastUse[name] and os.clock() - lastUse[name] < cd then return end
+	lastUse[name] = os.clock()
+	R.Cast:FireServer(name)
+	local b = find(name)
+	if b then pop(b) end
+	cooldown(name, cd)
+end
+
+for name in CD do
+	local b = find(name)
+	if b then b.Activated:Connect(function() cast(name) end) end
+end
+
+UIS.InputBegan:Connect(function(i, gp)
+	if gp then return end
+	local n = KEYS[i.KeyCode]
+	if n then cast(n) end
+	if i.KeyCode == Enum.KeyCode.F then
+		local b = find("Showcase")
+		if b then b:Activate() end
+	end
+end)
+
+local run = find("Run")
+if run then
+	run.Activated:Connect(function()
+		local on = not lp:GetAttribute("SprintToggle")
+		lp:SetAttribute("SprintToggle", on)
+		run.BackgroundColor3 = on and Color3.fromRGB(40, 150, 70) or Color3.fromRGB(22, 24, 34)
+		pop(run)
+	end)
+end
+
+local jump = find("Jump")
+if jump then
+	jump.Activated:Connect(function()
+		lp:SetAttribute("JumpPing", os.clock())
+		pop(jump)
+	end)
+end
+
+local show = find("Showcase")
+if show then
+	local last = 0
+	show.Activated:Connect(function()
+		if os.clock() - last < 10 then return end
+		last = os.clock()
+		R.Showcase:FireServer()
+		pop(show)
+		local ov = show:FindFirstChild("CD")
+		if ov then
+			ov.Size = UDim2.fromScale(1, 1)
+			TweenService:Create(ov, TweenInfo.new(10, Enum.EasingStyle.Linear), {Size = UDim2.fromScale(1, 0)}):Play()
+		end
+	end)
+end
+]]></ProtectedString></Properties></Item></Item></Item>
+<Item class="StarterPlayer" referent="RBX0000F8"><Properties><string name="Name">StarterPlayer</string></Properties><Item class="StarterPlayerScripts" referent="RBX0000F6"><Properties><string name="Name">StarterPlayerScripts</string></Properties><Item class="LocalScript" referent="RBX0000F5"><Properties><string name="Name">ClientMain</string><ProtectedString name="Source"><![CDATA[--!nonstrict
+local Players = game:GetService("Players")
+local RS = game:GetService("ReplicatedStorage")
+local UIS = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local lp = Players.LocalPlayer
+local cam = workspace.CurrentCamera
+local R = RS:WaitForChild("Remotes")
+local Anim = require(RS:WaitForChild("Anim"))
+local VFX = require(RS:WaitForChild("VFX"))
+local Skills = require(RS:WaitForChild("Skills"))
+
+local char, hum, root
+local jumps, shift, lastJump, dustT = 0, false, 0, 0
+
+local function grounded()
+	return hum ~= nil and hum.FloorMaterial ~= Enum.Material.Air
+end
+
+local function airJump()
+	if not (char and hum and root) or hum.Health <= 0 then return end
+	if os.clock() - lastJump < 0.25 or jumps >= 1 or char:GetAttribute("Locked") then return end
+	jumps += 1
+	lastJump = os.clock()
+	Skills.DoubleJump(char)
+end
+
+local function onChar(c)
+	char = c
+	hum = c:WaitForChild("Humanoid")
+	root = c:WaitForChild("HumanoidRootPart")
+	jumps = 0
+	cam.CameraType = Enum.CameraType.Custom
+	cam.FieldOfView = 70
+	pcall(function() hum.UseJumpPower = false end)
+	local animate = c:WaitForChild("Animate", 5)
+	if animate then animate.Disabled = true end
+	local animator = hum:WaitForChild("Animator", 5)
+	task.spawn(function()
+		for _ = 1, 20 do
+			if animator then
+				for _, t in animator:GetPlayingAnimationTracks() do t:Stop(0) end
+			end
+			task.wait(0.1)
+		end
+	end)
+	Anim.Attach(c, "player")
+end
+lp.CharacterAdded:Connect(onChar)
+if lp.Character then task.spawn(onChar, lp.Character) end
+
+UIS.InputBegan:Connect(function(i, gp)
+	if gp then return end
+	if i.KeyCode == Enum.KeyCode.LeftShift then shift = true end
+end)
+UIS.InputEnded:Connect(function(i)
+	if i.KeyCode == Enum.KeyCode.LeftShift then shift = false end
+end)
+UIS.JumpRequest:Connect(function()
+	if not grounded() then airJump() end
+end)
+lp:GetAttributeChangedSignal("JumpPing"):Connect(function()
+	if not hum then return end
+	if grounded() then hum.Jump = true else airJump() end
+end)
+
+RunService.RenderStepped:Connect(function(dt)
+	if not (char and hum and hum.Parent and root) then return end
+	local sprint = (lp:GetAttribute("SprintToggle") or shift) and true or false
+	char:SetAttribute("Sprint", sprint)
+	local speed = sprint and 36 or 16
+	if char:GetAttribute("Transformed") then speed *= 1.35 end
+	local locked = char:GetAttribute("Locked")
+	if locked then speed = 0 end
+	hum.WalkSpeed = speed
+	pcall(function() hum.JumpHeight = locked and 0 or (char:GetAttribute("Transformed") and 12 or 7.2) end)
+	if grounded() then
+		jumps = 0
+		local v = root.AssemblyLinearVelocity
+		if sprint and Vector3.new(v.X, 0, v.Z).Magnitude > 20 and os.clock() - dustT > 0.14 then
+			dustT = os.clock()
+			VFX.Dust(root.Position - Vector3.new(0, 2.8, 0))
+		end
+	end
+end)
+
+R.Play.OnClientEvent:Connect(function(rig, name, target)
+	Skills.Play(rig, name, target)
+end)
+R.Dmg.OnClientEvent:Connect(function(pos, amt)
+	if typeof(pos) == "Vector3" and typeof(amt) == "number" then VFX.DamageText(pos, amt) end
+end)
+
+-- dummies breathe (idle) and labels get a font
+local dummies = workspace:WaitForChild("Dummies")
+for _, d in dummies:GetChildren() do
+	task.spawn(function()
+		d:WaitForChild("HumanoidRootPart")
+		Anim.Attach(d)
+		for _, x in d:GetDescendants() do
+			if x:IsA("TextLabel") then x.Font = Enum.Font.GothamBlack end
+		end
+	end)
+end
+]]></ProtectedString></Properties></Item></Item><Item class="StarterCharacterScripts" referent="RBX0000F7"><Properties><string name="Name">StarterCharacterScripts</string></Properties></Item></Item>
+</roblox>

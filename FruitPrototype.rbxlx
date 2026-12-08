@@ -1,0 +1,279 @@
+<roblox version="4"><Item class="Workspace" referent="R7"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="R1"><Properties><string name="Name">ArenaFloor</string><bool name="Anchored">true</bool><CoordinateFrame name="CFrame"><X>0</X><Y>-2</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Vector3 name="size"><X>160</X><Y>4</Y><Z>160</Z></Vector3><Color3uint8 name="Color3uint8">4291671170</Color3uint8><token name="Material">1296</token></Properties></Item><Item class="SpawnLocation" referent="R2"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Vector3 name="size"><X>10</X><Y>1</Y><Z>10</Z></Vector3><Color3uint8 name="Color3uint8">4280169050</Color3uint8><token name="Material">272</token></Properties></Item><Item class="Part" referent="R3"><Properties><string name="Name">Wall0</string><bool name="Anchored">true</bool><CoordinateFrame name="CFrame"><X>0</X><Y>3</Y><Z>-81</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Vector3 name="size"><X>164</X><Y>6</Y><Z>2</Z></Vector3><Color3uint8 name="Color3uint8">4285418285</Color3uint8><token name="Material">512</token></Properties></Item><Item class="Part" referent="R4"><Properties><string name="Name">Wall1</string><bool name="Anchored">true</bool><CoordinateFrame name="CFrame"><X>0</X><Y>3</Y><Z>81</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Vector3 name="size"><X>164</X><Y>6</Y><Z>2</Z></Vector3><Color3uint8 name="Color3uint8">4285418285</Color3uint8><token name="Material">512</token></Properties></Item><Item class="Part" referent="R5"><Properties><string name="Name">Wall2</string><bool name="Anchored">true</bool><CoordinateFrame name="CFrame"><X>-81</X><Y>3</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Vector3 name="size"><X>2</X><Y>6</Y><Z>160</Z></Vector3><Color3uint8 name="Color3uint8">4285418285</Color3uint8><token name="Material">512</token></Properties></Item><Item class="Part" referent="R6"><Properties><string name="Name">Wall3</string><bool name="Anchored">true</bool><CoordinateFrame name="CFrame"><X>81</X><Y>3</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Vector3 name="size"><X>2</X><Y>6</Y><Z>160</Z></Vector3><Color3uint8 name="Color3uint8">4285418285</Color3uint8><token name="Material">512</token></Properties></Item></Item><Item class="ServerScriptService" referent="R9"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="R8"><Properties><string name="Name">CombatServer</string><ProtectedString name="Source"><![CDATA[
+local Players,RS,TS,Debris,Run=game:GetService("Players"),game:GetService("ReplicatedStorage"),game:GetService("TweenService"),game:GetService("Debris"),game:GetService("RunService")
+local remote=Instance.new("RemoteEvent",RS) remote.Name="Combat"
+-- ملابس الـNPC: ضع هنا أرقام Shirt و Pants من متجر Roblox
+local SHIRT,PANTS=0,0
+local FRUITS={Fire=Color3.fromRGB(255,110,20),Ice=Color3.fromRGB(110,220,255),Bolt=Color3.fromRGB(255,230,60)}
+local base,cd={},{}
+
+local function joint(char,name)
+ local j=char:FindFirstChild(name,true)
+ if j and j:IsA("Motor6D") then return j,"C0" end
+ if j and j:IsA("AnimationConstraint") and j.Attachment0 then return j.Attachment0,"CFrame" end
+end
+local function pose(char,name,x,y,z,t)
+ local o,p=joint(char,name) if not o then return end
+ base[o]=base[o] or o[p]
+ local goal=base[o]*CFrame.Angles(math.rad(x),math.rad(y),math.rad(z))
+ if t then TS:Create(o,TweenInfo.new(t,Enum.EasingStyle.Back),{[p]=goal}):Play() else o[p]=goal end
+end
+local function reset(c) for _,n in {"RightShoulder","LeftShoulder","RightElbow","Waist","RightHip","LeftHip"} do pose(c,n,0,0,0,.2) end end
+
+local function part(size,cf,color,mat,life)
+ local p=Instance.new("Part") p.Anchored=true p.CanCollide=false p.CanQuery=false p.CanTouch=false
+ p.Size=size p.CFrame=cf p.Color=color p.Material=mat or Enum.Material.Neon p.Parent=workspace Debris:AddItem(p,life or 1) return p
+end
+local function burst(pos,color,n)
+ local p=part(Vector3.one,CFrame.new(pos),color,nil,1.5) p.Transparency=1
+ local e=Instance.new("ParticleEmitter",p) e.Color=ColorSequence.new(color) e.LightEmission=1 e.Rate=0
+ e.Speed=NumberRange.new(12,35) e.SpreadAngle=Vector2.new(180,180) e.Lifetime=NumberRange.new(.3,.8)
+ e.Size=NumberSequence.new(2,0) e.Drag=4 e:Emit(n or 40)
+ local l=Instance.new("PointLight",p) l.Color=color l.Range=24 l.Brightness=4 TS:Create(l,TweenInfo.new(.8),{Brightness=0}):Play()
+end
+local function ground(pos,color,r)
+ local ring=part(Vector3.new(.3,2,2),CFrame.new(pos.X,.2,pos.Z)*CFrame.Angles(0,0,math.pi/2),color)
+ ring.Shape=Enum.PartType.Cylinder TS:Create(ring,TweenInfo.new(.5),{Size=Vector3.new(.3,r*2,r*2),Transparency=1}):Play()
+ for i=1,12 do
+  local a=i/12*math.pi*2
+  local cf=CFrame.new(pos.X+math.cos(a)*r*.6,-1,pos.Z+math.sin(a)*r*.6)*CFrame.Angles(math.random(),a,math.random())
+  local rock=part(Vector3.new(2,2,2)*(math.random(7,13)/10),cf,Color3.fromRGB(90,75,60),Enum.Material.Slate,2.5)
+  TS:Create(rock,TweenInfo.new(.2,Enum.EasingStyle.Back),{CFrame=cf+Vector3.new(0,1.6,0)}):Play()
+  task.delay(1.6,function() TS:Create(rock,TweenInfo.new(.7),{CFrame=cf-Vector3.new(0,2,0),Transparency=1}):Play() end)
+ end
+end
+local enemies=Instance.new("Folder",workspace) enemies.Name="Enemies"
+local function hit(plr,pos,r,dmg,effect)
+ for _,m in enemies:GetChildren() do
+  local h,root=m:FindFirstChildOfClass("Humanoid"),m:FindFirstChild("HumanoidRootPart")
+  if h and root and h.Health>0 and (root.Position-pos).Magnitude<=r then
+   h:TakeDamage(dmg) remote:FireClient(plr,"dmg",root.Position,dmg)
+   if effect=="Ice" or effect=="Bolt" then
+    m:SetAttribute("Stun",os.clock()+(effect=="Ice" and 2.5 or 1.2))
+    if effect=="Ice" then local b=part(Vector3.new(4.5,6,4.5),root.CFrame,FRUITS.Ice,Enum.Material.Ice,2.5) b.Transparency=.45 end
+   elseif effect=="Fire" then task.spawn(function() for i=1,3 do task.wait(.6) h:TakeDamage(4) burst(root.Position,FRUITS.Fire,8) end end) end
+   if h.Health<=0 then
+    local s=plr:FindFirstChild("leaderstats") if s then s.Beli.Value+=50 s.XP.Value+=25 end
+   end
+  end
+ end
+end
+
+remote.OnServerEvent:Connect(function(plr,action,fruit)
+ if action=="ready" then plr:SetAttribute("Ready",true) return end
+ local c=plr.Character local h=c and c:FindFirstChildOfClass("Humanoid") local root=c and c:FindFirstChild("HumanoidRootPart")
+ if not (h and root and h.Health>0 and FRUITS[fruit]) then return end
+ local cds={M1=.45,Q=3,E=6,R=12} if not cds[action] then return end
+ cd[plr]=cd[plr] or {} if os.clock()<(cd[plr][action] or 0) then return end
+ cd[plr][action]=os.clock()+cds[action]
+ local col,look=FRUITS[fruit],root.CFrame.LookVector
+ if action=="M1" then
+  pose(c,"RightShoulder",-20,0,25,.08) pose(c,"Waist",0,-30,0,.08) task.wait(.09)
+  pose(c,"RightShoulder",95,0,0,.07) pose(c,"Waist",0,30,0,.07)
+  local p=root.Position+look*4 burst(p,col,10) hit(plr,p,5,10)
+ elseif action=="Q" then
+  pose(c,"RightShoulder",90,0,50,.15) pose(c,"LeftShoulder",90,0,-50,.15) task.wait(.2)
+  pose(c,"RightShoulder",90,0,-10,.1) pose(c,"LeftShoulder",90,0,10,.1)
+  local start=root.Position+look*3
+  local ball=part(Vector3.one*3,CFrame.new(start),col) ball.Shape=Enum.PartType.Ball
+  local a0,a1=Instance.new("Attachment",ball),Instance.new("Attachment",ball) a0.Position=Vector3.new(0,1.3,0) a1.Position=-a0.Position
+  local tr=Instance.new("Trail",ball) tr.Attachment0=a0 tr.Attachment1=a1 tr.Color=ColorSequence.new(col) tr.Lifetime=.3
+  for i=1,20 do
+   ball.Position=start+look*i*3 task.wait(.025)
+   local near=false for _,m in enemies:GetChildren() do if m.PrimaryPart and (m.PrimaryPart.Position-ball.Position).Magnitude<5 then near=true end end
+   if near then break end
+  end
+  burst(ball.Position,col,50) ground(ball.Position,col,9) hit(plr,ball.Position,9,25,fruit) ball:Destroy()
+ elseif action=="E" then
+  pose(c,"RightShoulder",175,0,0,.25) pose(c,"LeftShoulder",175,0,0,.25) pose(c,"Waist",15,0,0,.25) task.wait(.35)
+  pose(c,"RightShoulder",40,0,0,.08) pose(c,"LeftShoulder",40,0,0,.08) pose(c,"Waist",-40,0,0,.08)
+  local p=root.Position burst(p,col,80) ground(p,col,18) hit(plr,p,18,35,fruit) remote:FireClient(plr,"shake")
+ else
+  pose(c,"RightShoulder",180,0,0,.4) pose(c,"LeftShoulder",30,0,-40,.4) burst(root.Position,col,60) task.wait(.6)
+  pose(c,"RightShoulder",70,0,0,.1)
+  local center=root.Position+look*18
+  for i=1,6 do
+   local p=center+Vector3.new(math.random(-10,10),0,math.random(-10,10))
+   local beam=part(Vector3.new(3,60,3),CFrame.new(p.X,30,p.Z),col,nil,.4)
+   TS:Create(beam,TweenInfo.new(.4),{Transparency=1,Size=Vector3.new(.2,60,.2)}):Play()
+   burst(p,col) ground(p,col,10) hit(plr,p,11,22,fruit) remote:FireClient(plr,"shake") task.wait(.18)
+  end
+ end
+ task.wait(.2) reset(c)
+end)
+
+Players.PlayerAdded:Connect(function(plr)
+ local s=Instance.new("Folder",plr) s.Name="leaderstats"
+ for _,n in {"Beli","XP"} do Instance.new("IntValue",s).Name=n end
+end)
+
+local function spawnEnemy(i)
+ local d=Instance.new("HumanoidDescription") d.Shirt=SHIRT d.Pants=PANTS
+ local skin=Color3.fromRGB(215,160,120)
+ d.HeadColor,d.LeftArmColor,d.RightArmColor=skin,skin,skin
+ d.TorsoColor=Color3.fromRGB(150,35,35) d.LeftLegColor=Color3.fromRGB(35,35,50) d.RightLegColor=d.LeftLegColor
+ local m=Players:CreateHumanoidModelFromDescription(d,Enum.HumanoidRigType.R15)
+ m.Name="قرصان "..i local h=m.Humanoid h.MaxHealth=120 h.Health=120 h.WalkSpeed=10
+ m:PivotTo(CFrame.new((i-2.5)*14,5,-35)) m.Parent=enemies
+ local root=m.HumanoidRootPart root:SetNetworkOwner(nil)
+ local nextHit,attacking,t=0,false,0
+ local conn conn=Run.Heartbeat:Connect(function(dt)
+  if h.Health<=0 then return end
+  local target,best=nil,70
+  for _,p in Players:GetPlayers() do
+   local r=p:GetAttribute("Ready") and p.Character and p.Character:FindFirstChild("HumanoidRootPart")
+   if r and p.Character.Humanoid.Health>0 and (r.Position-root.Position).Magnitude<best then target,best=p,(r.Position-root.Position).Magnitude end
+  end
+  local stunned=os.clock()<(m:GetAttribute("Stun") or 0)
+  if stunned or not target then h:MoveTo(root.Position) return end
+  h:MoveTo(target.Character.HumanoidRootPart.Position)
+  if best>5 then
+   t+=dt*8 local s=math.sin(t)*35
+   pose(m,"RightHip",s,0,0) pose(m,"LeftHip",-s,0,0)
+   if not attacking then pose(m,"RightShoulder",-s,0,0) pose(m,"LeftShoulder",s,0,0) end
+  elseif os.clock()>nextHit then
+   nextHit=os.clock()+1.6 attacking=true
+   task.spawn(function()
+    pose(m,"RightShoulder",170,0,0,.4) task.wait(.45) pose(m,"RightShoulder",30,0,0,.1)
+    local c=target.Character
+    if h.Health>0 and c and (c.HumanoidRootPart.Position-root.Position).Magnitude<7 then c.Humanoid:TakeDamage(8) end
+    task.wait(.25) reset(m) attacking=false
+   end)
+  end
+ end)
+ h.Died:Connect(function() conn:Disconnect() task.wait(3) m:Destroy() task.wait(4) spawnEnemy(i) end)
+end
+for i=1,4 do task.spawn(spawnEnemy,i) end
+]]></ProtectedString></Properties></Item></Item><Item class="StarterPlayer" referent="R12"><Properties><string name="Name">StarterPlayer</string></Properties><Item class="StarterPlayerScripts" referent="R11"><Properties><string name="Name">StarterPlayerScripts</string></Properties><Item class="LocalScript" referent="R10"><Properties><string name="Name">CombatClient</string><ProtectedString name="Source"><![CDATA[
+local Players,RS,TS,UIS,Run=game:GetService("Players"),game:GetService("ReplicatedStorage"),game:GetService("TweenService"),game:GetService("UserInputService"),game:GetService("RunService")
+local plr,cam=Players.LocalPlayer,workspace.CurrentCamera
+local remote=RS:WaitForChild("Combat")
+-- أيقونات ForgeGUI: ارفعها ثم ضع الأرقام هنا
+local ICONS={Fire="",Ice="",Bolt=""}
+local INFO={Fire={"🔥","فاكهة النار",Color3.fromRGB(255,110,20)},Ice={"❄️","فاكهة الجليد",Color3.fromRGB(110,220,255)},Bolt={"⚡","فاكهة البرق",Color3.fromRGB(255,230,60)}}
+local ORDER,idx={"Fire","Ice","Bolt"},1
+local navy,gold=Color3.fromRGB(15,22,45),Color3.fromRGB(240,190,70)
+local gui=Instance.new("ScreenGui") gui.Name="HUD" gui.ResetOnSpawn=false gui.Parent=plr:WaitForChild("PlayerGui")
+
+local function make(class,parent,props)
+ local o=Instance.new(class) for k,v in props do o[k]=v end o.Parent=parent return o
+end
+local function style(o,r)
+ make("UICorner",o,{CornerRadius=UDim.new(r,0)})
+ make("UIStroke",o,{Color=gold,Thickness=2,ApplyStrokeMode=Enum.ApplyStrokeMode.Border})
+end
+local function text(parent,props)
+ local o=make("TextLabel",parent,{BackgroundTransparency=1,TextColor3=Color3.new(1,1,1),Font=Enum.Font.GothamBold,TextScaled=true,TextStrokeTransparency=.4})
+ for k,v in props do o[k]=v end return o
+end
+
+local top=make("Frame",gui,{AnchorPoint=Vector2.new(.5,0),Position=UDim2.new(.5,0,0,8),Size=UDim2.fromOffset(240,56),BackgroundColor3=navy,BackgroundTransparency=.15})
+style(top,.2)
+local bar=make("Frame",top,{Position=UDim2.fromOffset(10,8),Size=UDim2.fromOffset(220,18),BackgroundColor3=Color3.fromRGB(50,20,25)})
+local fill=make("Frame",bar,{Size=UDim2.fromScale(1,1),BackgroundColor3=Color3.fromRGB(60,210,100)})
+local hp=text(bar,{Size=UDim2.fromScale(1,1),ZIndex=2})
+local money=text(top,{Position=UDim2.fromOffset(10,31),Size=UDim2.fromOffset(220,18),TextColor3=gold})
+
+local pad=make("Frame",gui,{AnchorPoint=Vector2.new(1,1),Position=UDim2.fromScale(1,1),Size=UDim2.new(),BackgroundTransparency=1})
+local buttons={}
+local function skill(key,label,x,y,size,cooldown)
+ local b=make("TextButton",pad,{AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromOffset(x,y),Size=UDim2.fromOffset(size,size),BackgroundColor3=navy,Text="",AutoButtonColor=true})
+ style(b,.5)
+ local icon=make("ImageLabel",b,{Size=UDim2.fromScale(1,1),BackgroundTransparency=1})
+ make("UICorner",icon,{CornerRadius=UDim.new(.5,0)})
+ local emo=text(b,{AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.42),Size=UDim2.fromScale(.55,.5)})
+ text(b,{Position=UDim2.fromScale(.1,.68),Size=UDim2.fromScale(.8,.24),Text=label,ZIndex=3})
+ local timer=text(b,{Size=UDim2.fromScale(1,1),Text="",BackgroundColor3=Color3.new(),ZIndex=4})
+ make("UICorner",timer,{CornerRadius=UDim.new(.5,0)})
+ local ready=0
+ local function use()
+  if os.clock()<ready or gui:GetAttribute("Cine") then return end
+  ready=os.clock()+cooldown remote:FireServer(key,ORDER[idx])
+ end
+ b.Activated:Connect(use)
+ Run.RenderStepped:Connect(function()
+  local left=ready-os.clock()
+  timer.Text=left>.5 and tostring(math.ceil(left)) or ""
+  timer.BackgroundTransparency=left>0 and .45 or 1
+ end)
+ buttons[key]={use=use,icon=icon,emo=emo,b=b}
+end
+local touch=UIS.TouchEnabled
+skill("M1",touch and "ضرب" or "Click",-135,-50,64,.45)
+skill("Q",touch and "قذيفة" or "Q",-135,-122,56,3)
+skill("E",touch and "انفجار" or "E",-70,-135,56,6)
+skill("R",touch and "خارقة" or "R",-40,-202,56,12)
+
+local swap=make("TextButton",gui,{AnchorPoint=Vector2.new(1,0),Position=UDim2.new(1,-10,0,70),Size=UDim2.fromOffset(120,36),BackgroundColor3=navy,TextColor3=Color3.new(1,1,1),Font=Enum.Font.GothamBold,TextSize=14})
+style(swap,.3)
+local function refresh()
+ local f=ORDER[idx] local i=INFO[f]
+ swap.Text=i[1].." "..i[2]
+ for k,v in buttons do
+  local img=k~="M1" and ICONS[f] or ""
+  v.icon.Image=img v.emo.Text=img~="" and "" or (k=="M1" and "👊" or i[1])
+  v.b.BackgroundColor3=navy:Lerp(i[3],.25)
+ end
+end
+local function nextFruit() idx=idx%3+1 refresh() end
+swap.Activated:Connect(nextFruit) refresh()
+
+UIS.InputBegan:Connect(function(input,used)
+ if used then return end
+ if input.UserInputType==Enum.UserInputType.MouseButton1 then buttons.M1.use()
+ elseif input.KeyCode==Enum.KeyCode.F then nextFruit()
+ else local b=buttons[input.KeyCode.Name] if b then b.use() end end
+end)
+
+local shake=0
+remote.OnClientEvent:Connect(function(kind,pos,n)
+ if kind=="shake" then shake=1 return end
+ local p=make("Part",workspace,{Anchored=true,CanCollide=false,CanQuery=false,Transparency=1,Position=pos+Vector3.new(math.random(-2,2),3,0)})
+ local g=make("BillboardGui",p,{Size=UDim2.fromOffset(70,34),AlwaysOnTop=true})
+ text(g,{Size=UDim2.fromScale(1,1),Text="-"..n,TextColor3=gold})
+ TS:Create(p,TweenInfo.new(.8),{Position=p.Position+Vector3.new(0,4,0)}):Play()
+ task.delay(.8,function() p:Destroy() end)
+end)
+
+Run.RenderStepped:Connect(function(dt)
+ local vp=cam.ViewportSize
+ local tablet=touch and math.min(vp.X,vp.Y)>500
+ pad.Position=UDim2.new(1,tablet and -120 or 0,1,tablet and -30 or 0)
+ local h=plr.Character and plr.Character:FindFirstChildOfClass("Humanoid")
+ if h then
+  fill.Size=UDim2.fromScale(math.clamp(h.Health/h.MaxHealth,0,1),1) hp.Text=math.floor(h.Health).." HP"
+  shake=math.max(0,shake-dt*3)
+  h.CameraOffset=Vector3.new(math.random()-.5,math.random()-.5,0)*shake
+ end
+ local s=plr:FindFirstChild("leaderstats")
+ if s and s:FindFirstChild("XP") then money.Text="💰 "..s.Beli.Value.."   ⭐ "..s.XP.Value end
+end)
+
+-- الكاتسين
+task.spawn(function()
+ gui:SetAttribute("Cine",true) top.Visible=false pad.Visible=false swap.Visible=false
+ local cine=make("ScreenGui",plr.PlayerGui,{IgnoreGuiInset=true,DisplayOrder=5})
+ make("Frame",cine,{Size=UDim2.fromScale(1,.11),BackgroundColor3=Color3.new(),BorderSizePixel=0})
+ make("Frame",cine,{AnchorPoint=Vector2.new(0,1),Position=UDim2.fromScale(0,1),Size=UDim2.fromScale(1,.11),BackgroundColor3=Color3.new(),BorderSizePixel=0})
+ local sub=text(cine,{AnchorPoint=Vector2.new(.5,1),Position=UDim2.fromScale(.5,.86),Size=UDim2.fromScale(.7,.07)})
+ local skip=make("TextButton",cine,{AnchorPoint=Vector2.new(1,0),Position=UDim2.fromScale(.95,.14),Size=UDim2.fromOffset(90,34),Text="تخطي ⏭",BackgroundColor3=navy,TextColor3=gold,Font=Enum.Font.GothamBold,TextSize=15})
+ style(skip,.3)
+ local skipped=false skip.Activated:Connect(function() skipped=true end)
+ plr.CharacterAdded:Wait()
+ local shots={
+  {Vector3.new(90,60,90),Vector3.new(40,30,50),"في بحر بعيد... تبدأ مغامرة جديدة"},
+  {Vector3.new(-30,12,-10),Vector3.new(20,9,-12),"القراصنة يسيطرون على الساحة!"},
+  {Vector3.new(0,25,45),Vector3.new(0,10,18),"استخدم قوة الفاكهة واهزمهم"}}
+ for _,s in shots do
+  if skipped then break end
+  sub.Text=s[3] cam.CameraType=Enum.CameraType.Scriptable
+  local look=Vector3.new(0,4,-20)
+  cam.CFrame=CFrame.lookAt(s[1],look)
+  TS:Create(cam,TweenInfo.new(3.5,Enum.EasingStyle.Sine),{CFrame=CFrame.lookAt(s[2],look)}):Play()
+  local t=os.clock() while os.clock()-t<3.5 and not skipped do task.wait() end
+ end
+ cine:Destroy() cam.CameraType=Enum.CameraType.Custom
+ cam.CameraSubject=plr.Character:WaitForChild("Humanoid")
+ gui:SetAttribute("Cine",false) top.Visible=true pad.Visible=true swap.Visible=true
+ remote:FireServer("ready")
+end)
+]]></ProtectedString></Properties></Item></Item></Item></roblox>
